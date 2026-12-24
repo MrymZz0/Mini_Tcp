@@ -1,0 +1,1501 @@
+    [R] Mini-TCP Receiver ready on port 9000.
+===== T1 =====
+Mini-TCP Sender ready.
+Enter command: send sample.bin raw 0.1 0 0 0
+[LOSS] Seq #24 dropped by channel
+[LOSS] Seq #32 dropped by channel
+[LOSS] Seq #43 dropped by channel
+[LOSS] Seq #60 dropped by channel
+[LOSS] Seq #95 dropped by channel
+[LOSS] Seq #97 dropped by channel
+[LOSS] Seq #100 dropped by channel
+[LOSS] Seq #112 dropped by channel
+[LOSS] Seq #117 dropped by channel
+[LOSS] Seq #118 dropped by channel
+[LOSS] Seq #121 dropped by channel
+[LOSS] Seq #124 dropped by channel
+[LOSS] Seq #125 dropped by channel
+[LOSS] Seq #139 dropped by channel
+[LOSS] Seq #142 dropped by channel
+[LOSS] Seq #162 dropped by channel
+[LOSS] Seq #168 dropped by channel
+[LOSS] Seq #198 dropped by channel
+[LOSS] Seq #199 dropped by channel
+[LOSS] Seq #210 dropped by channel
+[LOSS] Seq #225 dropped by channel
+[LOSS] Seq #235 dropped by channel
+[LOSS] Seq #248 dropped by channel
+[LOSS] Seq #263 dropped by channel
+[LOSS] Seq #278 dropped by channel
+[LOSS] Seq #317 dropped by channel
+[LOSS] Seq #319 dropped by channel
+[LOSS] Seq #324 dropped by channel
+[LOSS] Seq #327 dropped by channel
+[LOSS] Seq #335 dropped by channel
+[LOSS] Seq #350 dropped by channel
+[LOSS] Seq #354 dropped by channel
+[LOSS] Seq #360 dropped by channel
+[LOSS] Seq #365 dropped by channel
+[LOSS] Seq #367 dropped by channel
+[LOSS] Seq #419 dropped by channel
+[LOSS] Seq #420 dropped by channel
+[LOSS] Seq #424 dropped by channel
+[LOSS] Seq #431 dropped by channel
+[LOSS] Seq #435 dropped by channel
+[LOSS] Seq #446 dropped by channel
+[LOSS] Seq #456 dropped by channel
+[LOSS] Seq #459 dropped by channel
+[LOSS] Seq #460 dropped by channel
+[LOSS] Seq #486 dropped by channel
+[LOSS] Seq #506 dropped by channel
+[LOSS] Seq #507 dropped by channel
+    [R] Saved recv_sample.bin (465000 bytes - missing 47 packets).
+Mode : raw
+Status : OK
+File : sample.bin (512000 bytes)
+Packets Sent : 512 (Retransmissions: 0, FastRtx: 0, Timeouts: 0)
+Completion Time : 0.05 s
+Throughput : 10677.08 KiB/s | Goodput: 9696.95 KiB/s
+Final EstRTT : - | Final RTO: -
+Integrity : MISMATCH
+===== T2 =====
+Enter command: send sample.bin gbn 0 0 0 0
+[CONN] SYN -> SYN-ACK -> ACK (ESTABLISHED)
+    [R] Saved recv_sample.bin (512000 bytes).
+[CONN] FIN -> ACK -> FIN -> ACK (TIME_WAIT -> CLOSED)
+Mode : gbn
+Status : OK
+File : sample.bin (512000 bytes)
+Packets Sent : 512 (Retransmissions: 0, FastRtx: 0, Timeouts: 0)
+Completion Time : 0.03 s
+Throughput : 14309.96 KiB/s | Goodput: 14309.96 KiB/s
+Final EstRTT : 0.7 ms | Final RTO: 20.0 ms
+Integrity : MATCH
+===== T3 =====
+Enter command: send sample.bin stop_and_wait 0.1 0 10 0
+[CONN] SYN -> SYN-ACK -> ACK (ESTABLISHED)
+[LOSS] Seq #19 dropped by channel
+[TIMEOUT] Seq #19 (RTO = 36.3 ms) -> [RETRANSMIT] Seq #19
+[ACK] Seq #19 confirmed
+[LOSS] Seq #24 dropped by channel
+[TIMEOUT] Seq #24 (RTO = 36.4 ms) -> [RETRANSMIT] Seq #24
+[ACK] Seq #24 confirmed
+[LOSS] Seq #34 dropped by channel
+[TIMEOUT] Seq #34 (RTO = 36.3 ms) -> [RETRANSMIT] Seq #34
+[ACK] Seq #34 confirmed
+[LOSS] Seq #45 dropped by channel
+[TIMEOUT] Seq #45 (RTO = 36.4 ms) -> [RETRANSMIT] Seq #45
+[ACK] Seq #45 confirmed
+[LOSS] Seq #48 dropped by channel
+[TIMEOUT] Seq #48 (RTO = 36.3 ms) -> [RETRANSMIT] Seq #48
+[ACK] Seq #48 confirmed
+[LOSS] Seq #75 dropped by channel
+[TIMEOUT] Seq #75 (RTO = 36.3 ms) -> [RETRANSMIT] Seq #75
+[ACK] Seq #75 confirmed
+[LOSS] Seq #77 dropped by channel
+[TIMEOUT] Seq #77 (RTO = 36.2 ms) -> [RETRANSMIT] Seq #77
+[ACK] Seq #77 confirmed
+[LOSS] Seq #78 dropped by channel
+[TIMEOUT] Seq #78 (RTO = 36.2 ms) -> [RETRANSMIT] Seq #78
+[ACK] Seq #78 confirmed
+[LOSS] Seq #82 dropped by channel
+[TIMEOUT] Seq #82 (RTO = 36.2 ms) -> [RETRANSMIT] Seq #82
+[ACK] Seq #82 confirmed
+[LOSS] Seq #93 dropped by channel
+[TIMEOUT] Seq #93 (RTO = 36.4 ms) -> [RETRANSMIT] Seq #93
+[ACK] Seq #93 confirmed
+[LOSS] Seq #98 dropped by channel
+[TIMEOUT] Seq #98 (RTO = 36.4 ms) -> [RETRANSMIT] Seq #98
+[LOSS] Seq #98 dropped by channel
+[TIMEOUT] Seq #98 (RTO = 72.8 ms) -> [RETRANSMIT] Seq #98
+[ACK] Seq #98 confirmed
+[LOSS] Seq #106 dropped by channel
+[TIMEOUT] Seq #106 (RTO = 36.5 ms) -> [RETRANSMIT] Seq #106
+[LOSS] Seq #106 dropped by channel
+[TIMEOUT] Seq #106 (RTO = 72.9 ms) -> [RETRANSMIT] Seq #106
+[ACK] Seq #106 confirmed
+[LOSS] Seq #109 dropped by channel
+[TIMEOUT] Seq #109 (RTO = 36.4 ms) -> [RETRANSMIT] Seq #109
+[ACK] Seq #109 confirmed
+[LOSS] Seq #112 dropped by channel
+[TIMEOUT] Seq #112 (RTO = 36.5 ms) -> [RETRANSMIT] Seq #112
+[ACK] Seq #112 confirmed
+[LOSS] Seq #147 dropped by channel
+[TIMEOUT] Seq #147 (RTO = 36.0 ms) -> [RETRANSMIT] Seq #147
+[ACK] Seq #147 confirmed
+[LOSS] Seq #156 dropped by channel
+[TIMEOUT] Seq #156 (RTO = 36.1 ms) -> [RETRANSMIT] Seq #156
+[LOSS] Seq #156 dropped by channel
+[TIMEOUT] Seq #156 (RTO = 72.2 ms) -> [RETRANSMIT] Seq #156
+[ACK] Seq #156 confirmed
+[LOSS] Seq #196 dropped by channel
+[TIMEOUT] Seq #196 (RTO = 36.4 ms) -> [RETRANSMIT] Seq #196
+[ACK] Seq #196 confirmed
+[LOSS] Seq #199 dropped by channel
+[TIMEOUT] Seq #199 (RTO = 36.2 ms) -> [RETRANSMIT] Seq #199
+[ACK] Seq #199 confirmed
+[LOSS] Seq #202 dropped by channel
+[TIMEOUT] Seq #202 (RTO = 36.3 ms) -> [RETRANSMIT] Seq #202
+[ACK] Seq #202 confirmed
+[LOSS] Seq #215 dropped by channel
+[TIMEOUT] Seq #215 (RTO = 36.1 ms) -> [RETRANSMIT] Seq #215
+[ACK] Seq #215 confirmed
+[LOSS] Seq #249 dropped by channel
+[TIMEOUT] Seq #249 (RTO = 36.0 ms) -> [RETRANSMIT] Seq #249
+[LOSS] Seq #249 dropped by channel
+[TIMEOUT] Seq #249 (RTO = 72.1 ms) -> [RETRANSMIT] Seq #249
+[ACK] Seq #249 confirmed
+[LOSS] Seq #259 dropped by channel
+[TIMEOUT] Seq #259 (RTO = 36.2 ms) -> [RETRANSMIT] Seq #259
+[ACK] Seq #259 confirmed
+[LOSS] Seq #275 dropped by channel
+[TIMEOUT] Seq #275 (RTO = 36.3 ms) -> [RETRANSMIT] Seq #275
+[ACK] Seq #275 confirmed
+[LOSS] Seq #296 dropped by channel
+[TIMEOUT] Seq #296 (RTO = 36.4 ms) -> [RETRANSMIT] Seq #296
+[ACK] Seq #296 confirmed
+[LOSS] Seq #301 dropped by channel
+[TIMEOUT] Seq #301 (RTO = 36.3 ms) -> [RETRANSMIT] Seq #301
+[ACK] Seq #301 confirmed
+[LOSS] Seq #304 dropped by channel
+[TIMEOUT] Seq #304 (RTO = 36.3 ms) -> [RETRANSMIT] Seq #304
+[ACK] Seq #304 confirmed
+[LOSS] Seq #305 dropped by channel
+[TIMEOUT] Seq #305 (RTO = 36.3 ms) -> [RETRANSMIT] Seq #305
+[ACK] Seq #305 confirmed
+[LOSS] Seq #313 dropped by channel
+[TIMEOUT] Seq #313 (RTO = 36.3 ms) -> [RETRANSMIT] Seq #313
+[LOSS] Seq #313 dropped by channel
+[TIMEOUT] Seq #313 (RTO = 72.5 ms) -> [RETRANSMIT] Seq #313
+[ACK] Seq #313 confirmed
+[LOSS] Seq #315 dropped by channel
+[TIMEOUT] Seq #315 (RTO = 36.3 ms) -> [RETRANSMIT] Seq #315
+[ACK] Seq #315 confirmed
+[LOSS] Seq #343 dropped by channel
+[TIMEOUT] Seq #343 (RTO = 36.3 ms) -> [RETRANSMIT] Seq #343
+[ACK] Seq #343 confirmed
+[LOSS] Seq #355 dropped by channel
+[TIMEOUT] Seq #355 (RTO = 36.3 ms) -> [RETRANSMIT] Seq #355
+[ACK] Seq #355 confirmed
+[LOSS] Seq #370 dropped by channel
+[TIMEOUT] Seq #370 (RTO = 36.2 ms) -> [RETRANSMIT] Seq #370
+[ACK] Seq #370 confirmed
+[LOSS] Seq #378 dropped by channel
+[TIMEOUT] Seq #378 (RTO = 36.0 ms) -> [RETRANSMIT] Seq #378
+[ACK] Seq #378 confirmed
+[LOSS] Seq #379 dropped by channel
+[TIMEOUT] Seq #379 (RTO = 36.0 ms) -> [RETRANSMIT] Seq #379
+[ACK] Seq #379 confirmed
+[LOSS] Seq #382 dropped by channel
+[TIMEOUT] Seq #382 (RTO = 36.1 ms) -> [RETRANSMIT] Seq #382
+[ACK] Seq #382 confirmed
+[LOSS] Seq #390 dropped by channel
+[TIMEOUT] Seq #390 (RTO = 35.9 ms) -> [RETRANSMIT] Seq #390
+[LOSS] Seq #390 dropped by channel
+[TIMEOUT] Seq #390 (RTO = 71.8 ms) -> [RETRANSMIT] Seq #390
+[ACK] Seq #390 confirmed
+[LOSS] Seq #393 dropped by channel
+[TIMEOUT] Seq #393 (RTO = 36.0 ms) -> [RETRANSMIT] Seq #393
+[ACK] Seq #393 confirmed
+[LOSS] Seq #395 dropped by channel
+[TIMEOUT] Seq #395 (RTO = 36.1 ms) -> [RETRANSMIT] Seq #395
+[ACK] Seq #395 confirmed
+[LOSS] Seq #410 dropped by channel
+[TIMEOUT] Seq #410 (RTO = 36.2 ms) -> [RETRANSMIT] Seq #410
+[LOSS] Seq #410 dropped by channel
+[TIMEOUT] Seq #410 (RTO = 72.3 ms) -> [RETRANSMIT] Seq #410
+[ACK] Seq #410 confirmed
+[LOSS] Seq #433 dropped by channel
+[TIMEOUT] Seq #433 (RTO = 36.4 ms) -> [RETRANSMIT] Seq #433
+[ACK] Seq #433 confirmed
+[LOSS] Seq #449 dropped by channel
+[TIMEOUT] Seq #449 (RTO = 36.1 ms) -> [RETRANSMIT] Seq #449
+[ACK] Seq #449 confirmed
+[LOSS] Seq #481 dropped by channel
+[TIMEOUT] Seq #481 (RTO = 36.2 ms) -> [RETRANSMIT] Seq #481
+[ACK] Seq #481 confirmed
+[LOSS] Seq #500 dropped by channel
+[TIMEOUT] Seq #500 (RTO = 36.2 ms) -> [RETRANSMIT] Seq #500
+[LOSS] Seq #500 dropped by channel
+[TIMEOUT] Seq #500 (RTO = 72.4 ms) -> [RETRANSMIT] Seq #500
+[ACK] Seq #500 confirmed
+[LOSS] Seq #501 dropped by channel
+[TIMEOUT] Seq #501 (RTO = 36.2 ms) -> [RETRANSMIT] Seq #501
+[ACK] Seq #501 confirmed
+[LOSS] Seq #512 dropped by channel
+[TIMEOUT] Seq #512 (RTO = 36.1 ms) -> [RETRANSMIT] Seq #512
+[ACK] Seq #512 confirmed
+    [R] Saved recv_sample.bin (512000 bytes).
+[CONN] FIN -> ACK -> FIN -> ACK (TIME_WAIT -> CLOSED)
+Mode : stop_and_wait
+Status : OK
+File : sample.bin (512000 bytes)
+Packets Sent : 565 (Retransmissions: 53, FastRtx: 0, Timeouts: 53)
+Completion Time : 18.80 s
+Throughput : 29.35 KiB/s | Goodput: 26.60 KiB/s
+Final EstRTT : 31.1 ms | Final RTO: 36.1 ms
+Integrity : MATCH
+===== T4 =====
+Enter command: send sample.bin stop_and_wait 0 0.1 10 0
+[CONN] SYN -> SYN-ACK -> ACK (ESTABLISHED)
+[CORRUPT] Seq #16 bit flipped by channel
+    [R] [CKSUM_ERR] Seq #16 corrupted -> packet discarded.
+[TIMEOUT] Seq #16 (RTO = 36.0 ms) -> [RETRANSMIT] Seq #16
+[CORRUPT] Seq #16 bit flipped by channel
+    [R] [CKSUM_ERR] Seq #16 corrupted -> packet discarded.
+[TIMEOUT] Seq #16 (RTO = 72.0 ms) -> [RETRANSMIT] Seq #16
+[ACK] Seq #16 confirmed
+[CORRUPT] Seq #27 bit flipped by channel
+    [R] [CKSUM_ERR] Seq #27 corrupted -> packet discarded.
+[TIMEOUT] Seq #27 (RTO = 36.2 ms) -> [RETRANSMIT] Seq #27
+[ACK] Seq #27 confirmed
+[TIMEOUT] Seq #33 (RTO = 38.4 ms) -> [RETRANSMIT] Seq #33
+[ACK] Seq #33 confirmed
+    [R] [DUPLICATE] Expected Seq #34, got #33 -> discarded, resent ACK #34.
+[CORRUPT] Seq #49 bit flipped by channel
+    [R] [CKSUM_ERR] Seq #49 corrupted -> packet discarded.
+[TIMEOUT] Seq #49 (RTO = 36.4 ms) -> [RETRANSMIT] Seq #49
+[ACK] Seq #49 confirmed
+[CORRUPT] Seq #57 bit flipped by channel
+    [R] [CKSUM_ERR] Seq #57 corrupted -> packet discarded.
+[TIMEOUT] Seq #57 (RTO = 36.4 ms) -> [RETRANSMIT] Seq #57
+[ACK] Seq #57 confirmed
+[CORRUPT] Seq #64 bit flipped by channel
+    [R] [CKSUM_ERR] Seq #64 corrupted -> packet discarded.
+[TIMEOUT] Seq #64 (RTO = 36.4 ms) -> [RETRANSMIT] Seq #64
+[ACK] Seq #64 confirmed
+[CORRUPT] Seq #66 bit flipped by channel
+    [R] [CKSUM_ERR] Seq #66 corrupted -> packet discarded.
+[TIMEOUT] Seq #66 (RTO = 36.4 ms) -> [RETRANSMIT] Seq #66
+[ACK] Seq #66 confirmed
+[CORRUPT] Seq #83 bit flipped by channel
+    [R] [CKSUM_ERR] Seq #83 corrupted -> packet discarded.
+[TIMEOUT] Seq #83 (RTO = 36.2 ms) -> [RETRANSMIT] Seq #83
+[ACK] Seq #83 confirmed
+[CORRUPT] Seq #88 bit flipped by channel
+    [R] [CKSUM_ERR] Seq #88 corrupted -> packet discarded.
+[TIMEOUT] Seq #88 (RTO = 36.2 ms) -> [RETRANSMIT] Seq #88
+[ACK] Seq #88 confirmed
+[CORRUPT] Seq #93 bit flipped by channel
+    [R] [CKSUM_ERR] Seq #93 corrupted -> packet discarded.
+[TIMEOUT] Seq #93 (RTO = 36.3 ms) -> [RETRANSMIT] Seq #93
+[ACK] Seq #93 confirmed
+[CORRUPT] Seq #103 bit flipped by channel
+    [R] [CKSUM_ERR] Seq #103 corrupted -> packet discarded.
+[TIMEOUT] Seq #103 (RTO = 36.0 ms) -> [RETRANSMIT] Seq #103
+[ACK] Seq #103 confirmed
+[CORRUPT] Seq #125 bit flipped by channel
+    [R] [CKSUM_ERR] Seq #125 corrupted -> packet discarded.
+[TIMEOUT] Seq #125 (RTO = 36.2 ms) -> [RETRANSMIT] Seq #125
+[ACK] Seq #125 confirmed
+[CORRUPT] Seq #135 bit flipped by channel
+    [R] [CKSUM_ERR] Seq #135 corrupted -> packet discarded.
+[TIMEOUT] Seq #135 (RTO = 36.1 ms) -> [RETRANSMIT] Seq #135
+[ACK] Seq #135 confirmed
+[CORRUPT] Seq #136 bit flipped by channel
+    [R] [CKSUM_ERR] Seq #136 corrupted -> packet discarded.
+[TIMEOUT] Seq #136 (RTO = 36.1 ms) -> [RETRANSMIT] Seq #136
+[ACK] Seq #136 confirmed
+[CORRUPT] Seq #161 bit flipped by channel
+    [R] [CKSUM_ERR] Seq #161 corrupted -> packet discarded.
+[TIMEOUT] Seq #161 (RTO = 36.2 ms) -> [RETRANSMIT] Seq #161
+[ACK] Seq #161 confirmed
+[CORRUPT] Seq #173 bit flipped by channel
+    [R] [CKSUM_ERR] Seq #173 corrupted -> packet discarded.
+[TIMEOUT] Seq #173 (RTO = 36.3 ms) -> [RETRANSMIT] Seq #173
+[ACK] Seq #173 confirmed
+[CORRUPT] Seq #175 bit flipped by channel
+    [R] [CKSUM_ERR] Seq #175 corrupted -> packet discarded.
+[TIMEOUT] Seq #175 (RTO = 36.2 ms) -> [RETRANSMIT] Seq #175
+[ACK] Seq #175 confirmed
+[CORRUPT] Seq #190 bit flipped by channel
+    [R] [CKSUM_ERR] Seq #190 corrupted -> packet discarded.
+[TIMEOUT] Seq #190 (RTO = 36.3 ms) -> [RETRANSMIT] Seq #190
+[ACK] Seq #190 confirmed
+[CORRUPT] Seq #204 bit flipped by channel
+    [R] [CKSUM_ERR] Seq #204 corrupted -> packet discarded.
+[TIMEOUT] Seq #204 (RTO = 36.2 ms) -> [RETRANSMIT] Seq #204
+[ACK] Seq #204 confirmed
+[CORRUPT] Seq #250 bit flipped by channel
+    [R] [CKSUM_ERR] Seq #250 corrupted -> packet discarded.
+[TIMEOUT] Seq #250 (RTO = 36.1 ms) -> [RETRANSMIT] Seq #250
+[ACK] Seq #250 confirmed
+[CORRUPT] Seq #257 bit flipped by channel
+    [R] [CKSUM_ERR] Seq #257 corrupted -> packet discarded.
+[TIMEOUT] Seq #257 (RTO = 36.1 ms) -> [RETRANSMIT] Seq #257
+[ACK] Seq #257 confirmed
+[CORRUPT] Seq #263 bit flipped by channel
+    [R] [CKSUM_ERR] Seq #263 corrupted -> packet discarded.
+[TIMEOUT] Seq #263 (RTO = 36.1 ms) -> [RETRANSMIT] Seq #263
+[ACK] Seq #263 confirmed
+[CORRUPT] Seq #282 bit flipped by channel
+    [R] [CKSUM_ERR] Seq #282 corrupted -> packet discarded.
+[TIMEOUT] Seq #282 (RTO = 36.2 ms) -> [RETRANSMIT] Seq #282
+[ACK] Seq #282 confirmed
+[CORRUPT] Seq #308 bit flipped by channel
+    [R] [CKSUM_ERR] Seq #308 corrupted -> packet discarded.
+[TIMEOUT] Seq #308 (RTO = 36.2 ms) -> [RETRANSMIT] Seq #308
+[ACK] Seq #308 confirmed
+[CORRUPT] Seq #310 bit flipped by channel
+    [R] [CKSUM_ERR] Seq #310 corrupted -> packet discarded.
+[TIMEOUT] Seq #310 (RTO = 36.3 ms) -> [RETRANSMIT] Seq #310
+[ACK] Seq #310 confirmed
+[CORRUPT] Seq #313 bit flipped by channel
+    [R] [CKSUM_ERR] Seq #313 corrupted -> packet discarded.
+[TIMEOUT] Seq #313 (RTO = 36.4 ms) -> [RETRANSMIT] Seq #313
+[ACK] Seq #313 confirmed
+[CORRUPT] Seq #322 bit flipped by channel
+    [R] [CKSUM_ERR] Seq #322 corrupted -> packet discarded.
+[TIMEOUT] Seq #322 (RTO = 36.4 ms) -> [RETRANSMIT] Seq #322
+[ACK] Seq #322 confirmed
+[CORRUPT] Seq #324 bit flipped by channel
+    [R] [CKSUM_ERR] Seq #324 corrupted -> packet discarded.
+[TIMEOUT] Seq #324 (RTO = 36.2 ms) -> [RETRANSMIT] Seq #324
+[ACK] Seq #324 confirmed
+[CORRUPT] Seq #326 bit flipped by channel
+    [R] [CKSUM_ERR] Seq #326 corrupted -> packet discarded.
+[TIMEOUT] Seq #326 (RTO = 36.2 ms) -> [RETRANSMIT] Seq #326
+[CORRUPT] Seq #326 bit flipped by channel
+    [R] [CKSUM_ERR] Seq #326 corrupted -> packet discarded.
+[TIMEOUT] Seq #326 (RTO = 72.5 ms) -> [RETRANSMIT] Seq #326
+[ACK] Seq #326 confirmed
+[CORRUPT] Seq #341 bit flipped by channel
+    [R] [CKSUM_ERR] Seq #341 corrupted -> packet discarded.
+[TIMEOUT] Seq #341 (RTO = 36.2 ms) -> [RETRANSMIT] Seq #341
+[CORRUPT] Seq #341 bit flipped by channel
+    [R] [CKSUM_ERR] Seq #341 corrupted -> packet discarded.
+[TIMEOUT] Seq #341 (RTO = 72.4 ms) -> [RETRANSMIT] Seq #341
+[ACK] Seq #341 confirmed
+[CORRUPT] Seq #348 bit flipped by channel
+    [R] [CKSUM_ERR] Seq #348 corrupted -> packet discarded.
+[TIMEOUT] Seq #348 (RTO = 36.2 ms) -> [RETRANSMIT] Seq #348
+[ACK] Seq #348 confirmed
+[CORRUPT] Seq #382 bit flipped by channel
+    [R] [CKSUM_ERR] Seq #382 corrupted -> packet discarded.
+[TIMEOUT] Seq #382 (RTO = 36.3 ms) -> [RETRANSMIT] Seq #382
+[ACK] Seq #382 confirmed
+[CORRUPT] Seq #388 bit flipped by channel
+    [R] [CKSUM_ERR] Seq #388 corrupted -> packet discarded.
+[TIMEOUT] Seq #388 (RTO = 36.2 ms) -> [RETRANSMIT] Seq #388
+[ACK] Seq #388 confirmed
+[CORRUPT] Seq #396 bit flipped by channel
+    [R] [CKSUM_ERR] Seq #396 corrupted -> packet discarded.
+[TIMEOUT] Seq #396 (RTO = 36.0 ms) -> [RETRANSMIT] Seq #396
+[CORRUPT] Seq #396 bit flipped by channel
+    [R] [CKSUM_ERR] Seq #396 corrupted -> packet discarded.
+[TIMEOUT] Seq #396 (RTO = 72.1 ms) -> [RETRANSMIT] Seq #396
+[ACK] Seq #396 confirmed
+[CORRUPT] Seq #409 bit flipped by channel
+    [R] [CKSUM_ERR] Seq #409 corrupted -> packet discarded.
+[TIMEOUT] Seq #409 (RTO = 36.1 ms) -> [RETRANSMIT] Seq #409
+[CORRUPT] Seq #409 bit flipped by channel
+    [R] [CKSUM_ERR] Seq #409 corrupted -> packet discarded.
+[TIMEOUT] Seq #409 (RTO = 72.1 ms) -> [RETRANSMIT] Seq #409
+[ACK] Seq #409 confirmed
+[CORRUPT] Seq #418 bit flipped by channel
+    [R] [CKSUM_ERR] Seq #418 corrupted -> packet discarded.
+[TIMEOUT] Seq #418 (RTO = 36.2 ms) -> [RETRANSMIT] Seq #418
+[CORRUPT] Seq #418 bit flipped by channel
+    [R] [CKSUM_ERR] Seq #418 corrupted -> packet discarded.
+[TIMEOUT] Seq #418 (RTO = 72.3 ms) -> [RETRANSMIT] Seq #418
+[ACK] Seq #418 confirmed
+[CORRUPT] Seq #430 bit flipped by channel
+    [R] [CKSUM_ERR] Seq #430 corrupted -> packet discarded.
+[TIMEOUT] Seq #430 (RTO = 36.3 ms) -> [RETRANSMIT] Seq #430
+[ACK] Seq #430 confirmed
+[CORRUPT] Seq #453 bit flipped by channel
+    [R] [CKSUM_ERR] Seq #453 corrupted -> packet discarded.
+[TIMEOUT] Seq #453 (RTO = 36.1 ms) -> [RETRANSMIT] Seq #453
+[CORRUPT] Seq #453 bit flipped by channel
+    [R] [CKSUM_ERR] Seq #453 corrupted -> packet discarded.
+[TIMEOUT] Seq #453 (RTO = 72.2 ms) -> [RETRANSMIT] Seq #453
+[ACK] Seq #453 confirmed
+[CORRUPT] Seq #461 bit flipped by channel
+    [R] [CKSUM_ERR] Seq #461 corrupted -> packet discarded.
+[TIMEOUT] Seq #461 (RTO = 36.1 ms) -> [RETRANSMIT] Seq #461
+[ACK] Seq #461 confirmed
+[CORRUPT] Seq #465 bit flipped by channel
+    [R] [CKSUM_ERR] Seq #465 corrupted -> packet discarded.
+[TIMEOUT] Seq #465 (RTO = 36.2 ms) -> [RETRANSMIT] Seq #465
+[CORRUPT] Seq #465 bit flipped by channel
+    [R] [CKSUM_ERR] Seq #465 corrupted -> packet discarded.
+[TIMEOUT] Seq #465 (RTO = 72.4 ms) -> [RETRANSMIT] Seq #465
+[ACK] Seq #465 confirmed
+[CORRUPT] Seq #470 bit flipped by channel
+    [R] [CKSUM_ERR] Seq #470 corrupted -> packet discarded.
+[TIMEOUT] Seq #470 (RTO = 36.3 ms) -> [RETRANSMIT] Seq #470
+[ACK] Seq #470 confirmed
+[CORRUPT] Seq #479 bit flipped by channel
+    [R] [CKSUM_ERR] Seq #479 corrupted -> packet discarded.
+[TIMEOUT] Seq #479 (RTO = 36.2 ms) -> [RETRANSMIT] Seq #479
+[ACK] Seq #479 confirmed
+[CORRUPT] Seq #503 bit flipped by channel
+    [R] [CKSUM_ERR] Seq #503 corrupted -> packet discarded.
+[TIMEOUT] Seq #503 (RTO = 36.1 ms) -> [RETRANSMIT] Seq #503
+[ACK] Seq #503 confirmed
+[CORRUPT] Seq #504 bit flipped by channel
+    [R] [CKSUM_ERR] Seq #504 corrupted -> packet discarded.
+[TIMEOUT] Seq #504 (RTO = 36.1 ms) -> [RETRANSMIT] Seq #504
+[ACK] Seq #504 confirmed
+[CORRUPT] Seq #511 bit flipped by channel
+    [R] [CKSUM_ERR] Seq #511 corrupted -> packet discarded.
+[TIMEOUT] Seq #511 (RTO = 36.0 ms) -> [RETRANSMIT] Seq #511
+[ACK] Seq #511 confirmed
+    [R] Saved recv_sample.bin (512000 bytes).
+[CONN] FIN -> ACK -> FIN -> ACK (TIME_WAIT -> CLOSED)
+Mode : stop_and_wait
+Status : OK
+File : sample.bin (512000 bytes)
+Packets Sent : 565 (Retransmissions: 53, FastRtx: 0, Timeouts: 53)
+Completion Time : 18.73 s
+Throughput : 29.46 KiB/s | Goodput: 26.69 KiB/s
+Final EstRTT : 31.1 ms | Final RTO: 36.1 ms
+Integrity : MATCH
+===== T5 =====
+Enter command: send sample.bin gbn 0.05 0 20 0
+[CONN] SYN -> SYN-ACK -> ACK (ESTABLISHED)
+[LOSS] Seq #10 dropped by channel
+    [R] [OUT_OF_ORDER] Expected Seq #10, got #11 -> discarded, resent ACK #10.
+    [R] [OUT_OF_ORDER] Expected Seq #10, got #12 -> discarded, resent ACK #10.
+    [R] [OUT_OF_ORDER] Expected Seq #10, got #13 -> discarded, resent ACK #10.
+    [R] [OUT_OF_ORDER] Expected Seq #10, got #14 -> discarded, resent ACK #10.
+    [R] [OUT_OF_ORDER] Expected Seq #10, got #15 -> discarded, resent ACK #10.
+[FAST_RTX] 3 dup ACKs for Seq #10 -> [RETRANSMIT] Seq #10 (ssthresh=5000, cwnd=8000)
+    [R] [OUT_OF_ORDER] Expected Seq #10, got #16 -> discarded, resent ACK #10.
+    [R] [OUT_OF_ORDER] Expected Seq #10, got #17 -> discarded, resent ACK #10.
+    [R] [OUT_OF_ORDER] Expected Seq #10, got #18 -> discarded, resent ACK #10.
+    [R] [OUT_OF_ORDER] Expected Seq #10, got #19 -> discarded, resent ACK #10.
+[ACK] Seq #10 confirmed
+    [R] [OUT_OF_ORDER] Expected Seq #11, got #20 -> discarded, resent ACK #11.
+    [R] [OUT_OF_ORDER] Expected Seq #11, got #21 -> discarded, resent ACK #11.
+    [R] [OUT_OF_ORDER] Expected Seq #11, got #22 -> discarded, resent ACK #11.
+    [R] [OUT_OF_ORDER] Expected Seq #11, got #23 -> discarded, resent ACK #11.
+[FAST_RTX] 3 dup ACKs for Seq #11 -> [RETRANSMIT] Seq #11 (ssthresh=2500, cwnd=5500)
+[ACK] Seq #11 confirmed
+[TIMEOUT] Seq #12 (RTO = 85.8 ms) -> [RETRANSMIT] Window Seq #12..#23 (cwnd reset to 1 MSS)
+[LOSS] Seq #16 dropped by channel
+    [R] [OUT_OF_ORDER] Expected Seq #16, got #17 -> discarded, resent ACK #16.
+    [R] [OUT_OF_ORDER] Expected Seq #16, got #18 -> discarded, resent ACK #16.
+    [R] [OUT_OF_ORDER] Expected Seq #16, got #19 -> discarded, resent ACK #16.
+    [R] [OUT_OF_ORDER] Expected Seq #16, got #20 -> discarded, resent ACK #16.
+    [R] [OUT_OF_ORDER] Expected Seq #16, got #21 -> discarded, resent ACK #16.
+    [R] [OUT_OF_ORDER] Expected Seq #16, got #22 -> discarded, resent ACK #16.
+    [R] [OUT_OF_ORDER] Expected Seq #16, got #23 -> discarded, resent ACK #16.
+[ACK] Seq #12 confirmed
+[ACK] Seq #13 confirmed
+[ACK] Seq #14 confirmed
+[ACK] Seq #15 confirmed
+[FAST_RTX] 3 dup ACKs for Seq #16 -> [RETRANSMIT] Seq #16 (ssthresh=1622, cwnd=4622)
+[ACK] Seq #16 confirmed
+[TIMEOUT] Seq #17 (RTO = 85.8 ms) -> [RETRANSMIT] Window Seq #17..#23 (cwnd reset to 1 MSS)
+[LOSS] Seq #17 dropped by channel
+    [R] [OUT_OF_ORDER] Expected Seq #17, got #18 -> discarded, resent ACK #17.
+    [R] [OUT_OF_ORDER] Expected Seq #17, got #19 -> discarded, resent ACK #17.
+    [R] [OUT_OF_ORDER] Expected Seq #17, got #20 -> discarded, resent ACK #17.
+    [R] [OUT_OF_ORDER] Expected Seq #17, got #21 -> discarded, resent ACK #17.
+    [R] [OUT_OF_ORDER] Expected Seq #17, got #22 -> discarded, resent ACK #17.
+    [R] [OUT_OF_ORDER] Expected Seq #17, got #23 -> discarded, resent ACK #17.
+[FAST_RTX] 3 dup ACKs for Seq #17 -> [RETRANSMIT] Seq #17 (ssthresh=1000, cwnd=4000)
+[ACK] Seq #17 confirmed
+[TIMEOUT] Seq #18 (RTO = 85.8 ms) -> [RETRANSMIT] Window Seq #18..#23 (cwnd reset to 1 MSS)
+[ACK] Seq #18 confirmed
+[ACK] Seq #19 confirmed
+[ACK] Seq #20 confirmed
+[ACK] Seq #21 confirmed
+[ACK] Seq #22 confirmed
+[ACK] Seq #23 confirmed
+[LOSS] Seq #28 dropped by channel
+    [R] [OUT_OF_ORDER] Expected Seq #28, got #29 -> discarded, resent ACK #28.
+    [R] [OUT_OF_ORDER] Expected Seq #28, got #30 -> discarded, resent ACK #28.
+    [R] [OUT_OF_ORDER] Expected Seq #28, got #31 -> discarded, resent ACK #28.
+[FAST_RTX] 3 dup ACKs for Seq #28 -> [RETRANSMIT] Seq #28 (ssthresh=2394, cwnd=5394)
+    [R] [OUT_OF_ORDER] Expected Seq #29, got #32 -> discarded, resent ACK #29.
+[ACK] Seq #28 confirmed
+[TIMEOUT] Seq #29 (RTO = 72.7 ms) -> [RETRANSMIT] Window Seq #29..#32 (cwnd reset to 1 MSS)
+[ACK] Seq #29 confirmed
+[ACK] Seq #30 confirmed
+[ACK] Seq #31 confirmed
+[ACK] Seq #32 confirmed
+[LOSS] Seq #35 dropped by channel
+    [R] [OUT_OF_ORDER] Expected Seq #35, got #36 -> discarded, resent ACK #35.
+    [R] [OUT_OF_ORDER] Expected Seq #35, got #37 -> discarded, resent ACK #35.
+[TIMEOUT] Seq #35 (RTO = 70.9 ms) -> [RETRANSMIT] Window Seq #35..#37 (cwnd reset to 1 MSS)
+[ACK] Seq #35 confirmed
+[ACK] Seq #36 confirmed
+[ACK] Seq #37 confirmed
+[LOSS] Seq #42 dropped by channel
+    [R] [OUT_OF_ORDER] Expected Seq #42, got #43 -> discarded, resent ACK #42.
+    [R] [OUT_OF_ORDER] Expected Seq #42, got #44 -> discarded, resent ACK #42.
+    [R] [OUT_OF_ORDER] Expected Seq #42, got #45 -> discarded, resent ACK #42.
+[FAST_RTX] 3 dup ACKs for Seq #42 -> [RETRANSMIT] Seq #42 (ssthresh=2047, cwnd=5047)
+    [R] [OUT_OF_ORDER] Expected Seq #43, got #46 -> discarded, resent ACK #43.
+[ACK] Seq #42 confirmed
+[TIMEOUT] Seq #43 (RTO = 67.4 ms) -> [RETRANSMIT] Window Seq #43..#46 (cwnd reset to 1 MSS)
+[ACK] Seq #43 confirmed
+[ACK] Seq #44 confirmed
+[ACK] Seq #45 confirmed
+[ACK] Seq #46 confirmed
+[LOSS] Seq #127 dropped by channel
+    [R] [OUT_OF_ORDER] Expected Seq #127, got #128 -> discarded, resent ACK #127.
+    [R] [OUT_OF_ORDER] Expected Seq #127, got #129 -> discarded, resent ACK #127.
+    [R] [OUT_OF_ORDER] Expected Seq #127, got #130 -> discarded, resent ACK #127.
+    [R] [OUT_OF_ORDER] Expected Seq #127, got #131 -> discarded, resent ACK #127.
+    [R] [OUT_OF_ORDER] Expected Seq #127, got #132 -> discarded, resent ACK #127.
+    [R] [OUT_OF_ORDER] Expected Seq #127, got #133 -> discarded, resent ACK #127.
+    [R] [OUT_OF_ORDER] Expected Seq #127, got #134 -> discarded, resent ACK #127.
+    [R] [OUT_OF_ORDER] Expected Seq #127, got #135 -> discarded, resent ACK #127.
+    [R] [OUT_OF_ORDER] Expected Seq #127, got #136 -> discarded, resent ACK #127.
+    [R] [OUT_OF_ORDER] Expected Seq #127, got #137 -> discarded, resent ACK #127.
+    [R] [OUT_OF_ORDER] Expected Seq #127, got #138 -> discarded, resent ACK #127.
+[FAST_RTX] 3 dup ACKs for Seq #127 -> [RETRANSMIT] Seq #127 (ssthresh=6556, cwnd=9556)
+    [R] [OUT_OF_ORDER] Expected Seq #127, got #139 -> discarded, resent ACK #127.
+    [R] [OUT_OF_ORDER] Expected Seq #128, got #140 -> discarded, resent ACK #128.
+    [R] [OUT_OF_ORDER] Expected Seq #128, got #141 -> discarded, resent ACK #128.
+    [R] [OUT_OF_ORDER] Expected Seq #128, got #142 -> discarded, resent ACK #128.
+    [R] [OUT_OF_ORDER] Expected Seq #128, got #143 -> discarded, resent ACK #128.
+[ACK] Seq #127 confirmed
+[FAST_RTX] 3 dup ACKs for Seq #128 -> [RETRANSMIT] Seq #128 (ssthresh=3278, cwnd=6278)
+    [R] [OUT_OF_ORDER] Expected Seq #128, got #144 -> discarded, resent ACK #128.
+[ACK] Seq #128 confirmed
+[TIMEOUT] Seq #129 (RTO = 66.9 ms) -> [RETRANSMIT] Window Seq #129..#144 (cwnd reset to 1 MSS)
+[LOSS] Seq #144 dropped by channel
+[ACK] Seq #129 confirmed
+[ACK] Seq #130 confirmed
+[ACK] Seq #131 confirmed
+[ACK] Seq #132 confirmed
+[ACK] Seq #133 confirmed
+[ACK] Seq #134 confirmed
+[ACK] Seq #135 confirmed
+[ACK] Seq #136 confirmed
+[ACK] Seq #137 confirmed
+[ACK] Seq #138 confirmed
+[ACK] Seq #139 confirmed
+[ACK] Seq #140 confirmed
+[ACK] Seq #141 confirmed
+[ACK] Seq #142 confirmed
+[ACK] Seq #143 confirmed
+    [R] [OUT_OF_ORDER] Expected Seq #144, got #145 -> discarded, resent ACK #144.
+    [R] [OUT_OF_ORDER] Expected Seq #144, got #146 -> discarded, resent ACK #144.
+    [R] [OUT_OF_ORDER] Expected Seq #144, got #147 -> discarded, resent ACK #144.
+    [R] [OUT_OF_ORDER] Expected Seq #144, got #148 -> discarded, resent ACK #144.
+[FAST_RTX] 3 dup ACKs for Seq #144 -> [RETRANSMIT] Seq #144 (ssthresh=2877, cwnd=5877)
+    [R] [OUT_OF_ORDER] Expected Seq #145, got #149 -> discarded, resent ACK #145.
+[ACK] Seq #144 confirmed
+[TIMEOUT] Seq #145 (RTO = 66.9 ms) -> [RETRANSMIT] Window Seq #145..#149 (cwnd reset to 1 MSS)
+[ACK] Seq #145 confirmed
+[ACK] Seq #146 confirmed
+[ACK] Seq #147 confirmed
+[ACK] Seq #148 confirmed
+[ACK] Seq #149 confirmed
+[LOSS] Seq #160 dropped by channel
+    [R] [OUT_OF_ORDER] Expected Seq #160, got #161 -> discarded, resent ACK #160.
+[LOSS] Seq #164 dropped by channel
+    [R] [OUT_OF_ORDER] Expected Seq #160, got #162 -> discarded, resent ACK #160.
+    [R] [OUT_OF_ORDER] Expected Seq #160, got #163 -> discarded, resent ACK #160.
+[FAST_RTX] 3 dup ACKs for Seq #160 -> [RETRANSMIT] Seq #160 (ssthresh=2877, cwnd=5877)
+[ACK] Seq #160 confirmed
+[TIMEOUT] Seq #161 (RTO = 67.5 ms) -> [RETRANSMIT] Window Seq #161..#164 (cwnd reset to 1 MSS)
+[LOSS] Seq #164 dropped by channel
+[ACK] Seq #161 confirmed
+[ACK] Seq #162 confirmed
+[ACK] Seq #163 confirmed
+    [R] [OUT_OF_ORDER] Expected Seq #164, got #165 -> discarded, resent ACK #164.
+[TIMEOUT] Seq #164 (RTO = 67.5 ms) -> [RETRANSMIT] Window Seq #164..#165 (cwnd reset to 1 MSS)
+[ACK] Seq #164 confirmed
+[ACK] Seq #165 confirmed
+[LOSS] Seq #180 dropped by channel
+    [R] [OUT_OF_ORDER] Expected Seq #180, got #181 -> discarded, resent ACK #180.
+    [R] [OUT_OF_ORDER] Expected Seq #180, got #182 -> discarded, resent ACK #180.
+    [R] [OUT_OF_ORDER] Expected Seq #180, got #183 -> discarded, resent ACK #180.
+[FAST_RTX] 3 dup ACKs for Seq #180 -> [RETRANSMIT] Seq #180 (ssthresh=2964, cwnd=5964)
+    [R] [OUT_OF_ORDER] Expected Seq #180, got #184 -> discarded, resent ACK #180.
+[ACK] Seq #180 confirmed
+    [R] [OUT_OF_ORDER] Expected Seq #181, got #185 -> discarded, resent ACK #181.
+[TIMEOUT] Seq #181 (RTO = 67.7 ms) -> [RETRANSMIT] Window Seq #181..#185 (cwnd reset to 1 MSS)
+[ACK] Seq #181 confirmed
+[ACK] Seq #182 confirmed
+[ACK] Seq #183 confirmed
+[ACK] Seq #184 confirmed
+[ACK] Seq #185 confirmed
+[LOSS] Seq #215 dropped by channel
+    [R] [OUT_OF_ORDER] Expected Seq #215, got #216 -> discarded, resent ACK #215.
+    [R] [OUT_OF_ORDER] Expected Seq #215, got #217 -> discarded, resent ACK #215.
+    [R] [OUT_OF_ORDER] Expected Seq #215, got #218 -> discarded, resent ACK #215.
+    [R] [OUT_OF_ORDER] Expected Seq #215, got #219 -> discarded, resent ACK #215.
+    [R] [OUT_OF_ORDER] Expected Seq #215, got #220 -> discarded, resent ACK #215.
+    [R] [OUT_OF_ORDER] Expected Seq #215, got #221 -> discarded, resent ACK #215.
+    [R] [OUT_OF_ORDER] Expected Seq #215, got #222 -> discarded, resent ACK #215.
+[FAST_RTX] 3 dup ACKs for Seq #215 -> [RETRANSMIT] Seq #215 (ssthresh=4228, cwnd=7228)
+    [R] [OUT_OF_ORDER] Expected Seq #216, got #223 -> discarded, resent ACK #216.
+    [R] [OUT_OF_ORDER] Expected Seq #216, got #224 -> discarded, resent ACK #216.
+    [R] [OUT_OF_ORDER] Expected Seq #216, got #225 -> discarded, resent ACK #216.
+[ACK] Seq #215 confirmed
+[FAST_RTX] 3 dup ACKs for Seq #216 -> [RETRANSMIT] Seq #216 (ssthresh=2114, cwnd=5114)
+[ACK] Seq #216 confirmed
+[TIMEOUT] Seq #217 (RTO = 68.0 ms) -> [RETRANSMIT] Window Seq #217..#225 (cwnd reset to 1 MSS)
+[ACK] Seq #217 confirmed
+[ACK] Seq #218 confirmed
+[ACK] Seq #219 confirmed
+[ACK] Seq #220 confirmed
+[ACK] Seq #221 confirmed
+[ACK] Seq #222 confirmed
+[ACK] Seq #223 confirmed
+[ACK] Seq #224 confirmed
+[ACK] Seq #225 confirmed
+[LOSS] Seq #242 dropped by channel
+    [R] [OUT_OF_ORDER] Expected Seq #242, got #243 -> discarded, resent ACK #242.
+    [R] [OUT_OF_ORDER] Expected Seq #242, got #244 -> discarded, resent ACK #242.
+    [R] [OUT_OF_ORDER] Expected Seq #242, got #245 -> discarded, resent ACK #242.
+    [R] [OUT_OF_ORDER] Expected Seq #242, got #246 -> discarded, resent ACK #242.
+    [R] [OUT_OF_ORDER] Expected Seq #242, got #247 -> discarded, resent ACK #242.
+[FAST_RTX] 3 dup ACKs for Seq #242 -> [RETRANSMIT] Seq #242 (ssthresh=3652, cwnd=6652)
+    [R] [OUT_OF_ORDER] Expected Seq #242, got #248 -> discarded, resent ACK #242.
+    [R] [OUT_OF_ORDER] Expected Seq #243, got #249 -> discarded, resent ACK #243.
+[ACK] Seq #242 confirmed
+    [R] [OUT_OF_ORDER] Expected Seq #243, got #250 -> discarded, resent ACK #243.
+[TIMEOUT] Seq #243 (RTO = 68.1 ms) -> [RETRANSMIT] Window Seq #243..#250 (cwnd reset to 1 MSS)
+[ACK] Seq #243 confirmed
+[ACK] Seq #244 confirmed
+[ACK] Seq #245 confirmed
+[ACK] Seq #246 confirmed
+[ACK] Seq #247 confirmed
+[ACK] Seq #248 confirmed
+[ACK] Seq #249 confirmed
+[ACK] Seq #250 confirmed
+[LOSS] Seq #293 dropped by channel
+    [R] [OUT_OF_ORDER] Expected Seq #293, got #294 -> discarded, resent ACK #293.
+    [R] [OUT_OF_ORDER] Expected Seq #293, got #295 -> discarded, resent ACK #293.
+    [R] [OUT_OF_ORDER] Expected Seq #293, got #296 -> discarded, resent ACK #293.
+[FAST_RTX] 3 dup ACKs for Seq #293 -> [RETRANSMIT] Seq #293 (ssthresh=5091, cwnd=8091)
+    [R] [OUT_OF_ORDER] Expected Seq #293, got #297 -> discarded, resent ACK #293.
+    [R] [OUT_OF_ORDER] Expected Seq #293, got #298 -> discarded, resent ACK #293.
+    [R] [OUT_OF_ORDER] Expected Seq #293, got #299 -> discarded, resent ACK #293.
+    [R] [OUT_OF_ORDER] Expected Seq #293, got #300 -> discarded, resent ACK #293.
+    [R] [OUT_OF_ORDER] Expected Seq #293, got #301 -> discarded, resent ACK #293.
+    [R] [OUT_OF_ORDER] Expected Seq #293, got #302 -> discarded, resent ACK #293.
+[LOSS] Seq #306 dropped by channel
+[ACK] Seq #293 confirmed
+    [R] [OUT_OF_ORDER] Expected Seq #294, got #303 -> discarded, resent ACK #294.
+    [R] [OUT_OF_ORDER] Expected Seq #294, got #304 -> discarded, resent ACK #294.
+    [R] [OUT_OF_ORDER] Expected Seq #294, got #305 -> discarded, resent ACK #294.
+[FAST_RTX] 3 dup ACKs for Seq #294 -> [RETRANSMIT] Seq #294 (ssthresh=2545, cwnd=5545)
+[ACK] Seq #294 confirmed
+[TIMEOUT] Seq #295 (RTO = 67.2 ms) -> [RETRANSMIT] Window Seq #295..#306 (cwnd reset to 1 MSS)
+[LOSS] Seq #304 dropped by channel
+[LOSS] Seq #306 dropped by channel
+    [R] [OUT_OF_ORDER] Expected Seq #304, got #305 -> discarded, resent ACK #304.
+[ACK] Seq #295 confirmed
+[ACK] Seq #296 confirmed
+[ACK] Seq #297 confirmed
+[ACK] Seq #298 confirmed
+[ACK] Seq #299 confirmed
+[ACK] Seq #300 confirmed
+[ACK] Seq #301 confirmed
+[ACK] Seq #302 confirmed
+[ACK] Seq #303 confirmed
+    [R] [OUT_OF_ORDER] Expected Seq #304, got #307 -> discarded, resent ACK #304.
+[TIMEOUT] Seq #304 (RTO = 67.2 ms) -> [RETRANSMIT] Window Seq #304..#307 (cwnd reset to 1 MSS)
+[LOSS] Seq #305 dropped by channel
+    [R] [OUT_OF_ORDER] Expected Seq #305, got #306 -> discarded, resent ACK #305.
+    [R] [OUT_OF_ORDER] Expected Seq #305, got #307 -> discarded, resent ACK #305.
+[ACK] Seq #304 confirmed
+[TIMEOUT] Seq #305 (RTO = 67.2 ms) -> [RETRANSMIT] Window Seq #305..#307 (cwnd reset to 1 MSS)
+[LOSS] Seq #307 dropped by channel
+[ACK] Seq #305 confirmed
+[ACK] Seq #306 confirmed
+    [R] [OUT_OF_ORDER] Expected Seq #307, got #308 -> discarded, resent ACK #307.
+[TIMEOUT] Seq #307 (RTO = 67.2 ms) -> [RETRANSMIT] Window Seq #307..#308 (cwnd reset to 1 MSS)
+[ACK] Seq #307 confirmed
+[ACK] Seq #308 confirmed
+[LOSS] Seq #342 dropped by channel
+    [R] [OUT_OF_ORDER] Expected Seq #342, got #343 -> discarded, resent ACK #342.
+    [R] [OUT_OF_ORDER] Expected Seq #342, got #344 -> discarded, resent ACK #342.
+    [R] [OUT_OF_ORDER] Expected Seq #342, got #345 -> discarded, resent ACK #342.
+    [R] [OUT_OF_ORDER] Expected Seq #342, got #346 -> discarded, resent ACK #342.
+    [R] [OUT_OF_ORDER] Expected Seq #342, got #347 -> discarded, resent ACK #342.
+[FAST_RTX] 3 dup ACKs for Seq #342 -> [RETRANSMIT] Seq #342 (ssthresh=4287, cwnd=7287)
+    [R] [OUT_OF_ORDER] Expected Seq #342, got #348 -> discarded, resent ACK #342.
+    [R] [OUT_OF_ORDER] Expected Seq #342, got #349 -> discarded, resent ACK #342.
+    [R] [OUT_OF_ORDER] Expected Seq #343, got #350 -> discarded, resent ACK #343.
+[ACK] Seq #342 confirmed
+    [R] [OUT_OF_ORDER] Expected Seq #343, got #351 -> discarded, resent ACK #343.
+    [R] [OUT_OF_ORDER] Expected Seq #343, got #352 -> discarded, resent ACK #343.
+[FAST_RTX] 3 dup ACKs for Seq #343 -> [RETRANSMIT] Seq #343 (ssthresh=2143, cwnd=5143)
+[ACK] Seq #343 confirmed
+[TIMEOUT] Seq #344 (RTO = 67.6 ms) -> [RETRANSMIT] Window Seq #344..#352 (cwnd reset to 1 MSS)
+[LOSS] Seq #348 dropped by channel
+[LOSS] Seq #351 dropped by channel
+    [R] [OUT_OF_ORDER] Expected Seq #348, got #349 -> discarded, resent ACK #348.
+    [R] [OUT_OF_ORDER] Expected Seq #348, got #350 -> discarded, resent ACK #348.
+    [R] [OUT_OF_ORDER] Expected Seq #348, got #352 -> discarded, resent ACK #348.
+[ACK] Seq #344 confirmed
+[ACK] Seq #345 confirmed
+[ACK] Seq #346 confirmed
+[ACK] Seq #347 confirmed
+[FAST_RTX] 3 dup ACKs for Seq #348 -> [RETRANSMIT] Seq #348 (ssthresh=1622, cwnd=4622)
+[ACK] Seq #348 confirmed
+[TIMEOUT] Seq #349 (RTO = 67.6 ms) -> [RETRANSMIT] Window Seq #349..#352 (cwnd reset to 1 MSS)
+[ACK] Seq #349 confirmed
+[ACK] Seq #350 confirmed
+[ACK] Seq #351 confirmed
+[ACK] Seq #352 confirmed
+[LOSS] Seq #430 dropped by channel
+    [R] [OUT_OF_ORDER] Expected Seq #430, got #431 -> discarded, resent ACK #430.
+    [R] [OUT_OF_ORDER] Expected Seq #430, got #432 -> discarded, resent ACK #430.
+    [R] [OUT_OF_ORDER] Expected Seq #430, got #433 -> discarded, resent ACK #430.
+    [R] [OUT_OF_ORDER] Expected Seq #430, got #434 -> discarded, resent ACK #430.
+    [R] [OUT_OF_ORDER] Expected Seq #430, got #435 -> discarded, resent ACK #430.
+    [R] [OUT_OF_ORDER] Expected Seq #430, got #436 -> discarded, resent ACK #430.
+    [R] [OUT_OF_ORDER] Expected Seq #430, got #437 -> discarded, resent ACK #430.
+    [R] [OUT_OF_ORDER] Expected Seq #430, got #438 -> discarded, resent ACK #430.
+    [R] [OUT_OF_ORDER] Expected Seq #430, got #439 -> discarded, resent ACK #430.
+    [R] [OUT_OF_ORDER] Expected Seq #430, got #440 -> discarded, resent ACK #430.
+    [R] [OUT_OF_ORDER] Expected Seq #430, got #441 -> discarded, resent ACK #430.
+[FAST_RTX] 3 dup ACKs for Seq #430 -> [RETRANSMIT] Seq #430 (ssthresh=6440, cwnd=9440)
+    [R] [OUT_OF_ORDER] Expected Seq #431, got #442 -> discarded, resent ACK #431.
+    [R] [OUT_OF_ORDER] Expected Seq #431, got #443 -> discarded, resent ACK #431.
+    [R] [OUT_OF_ORDER] Expected Seq #431, got #444 -> discarded, resent ACK #431.
+    [R] [OUT_OF_ORDER] Expected Seq #431, got #445 -> discarded, resent ACK #431.
+    [R] [OUT_OF_ORDER] Expected Seq #431, got #446 -> discarded, resent ACK #431.
+[ACK] Seq #430 confirmed
+[FAST_RTX] 3 dup ACKs for Seq #431 -> [RETRANSMIT] Seq #431 (ssthresh=3220, cwnd=6220)
+[ACK] Seq #431 confirmed
+[TIMEOUT] Seq #432 (RTO = 67.6 ms) -> [RETRANSMIT] Window Seq #432..#446 (cwnd reset to 1 MSS)
+[ACK] Seq #432 confirmed
+[ACK] Seq #433 confirmed
+[ACK] Seq #434 confirmed
+[ACK] Seq #435 confirmed
+[ACK] Seq #436 confirmed
+[ACK] Seq #437 confirmed
+[ACK] Seq #438 confirmed
+[ACK] Seq #439 confirmed
+[ACK] Seq #440 confirmed
+[ACK] Seq #441 confirmed
+[ACK] Seq #442 confirmed
+[ACK] Seq #443 confirmed
+[ACK] Seq #444 confirmed
+[ACK] Seq #445 confirmed
+[ACK] Seq #446 confirmed
+[LOSS] Seq #496 dropped by channel
+    [R] [OUT_OF_ORDER] Expected Seq #496, got #497 -> discarded, resent ACK #496.
+    [R] [OUT_OF_ORDER] Expected Seq #496, got #498 -> discarded, resent ACK #496.
+    [R] [OUT_OF_ORDER] Expected Seq #496, got #499 -> discarded, resent ACK #496.
+    [R] [OUT_OF_ORDER] Expected Seq #496, got #500 -> discarded, resent ACK #496.
+    [R] [OUT_OF_ORDER] Expected Seq #496, got #501 -> discarded, resent ACK #496.
+    [R] [OUT_OF_ORDER] Expected Seq #496, got #502 -> discarded, resent ACK #496.
+[FAST_RTX] 3 dup ACKs for Seq #496 -> [RETRANSMIT] Seq #496 (ssthresh=5740, cwnd=8740)
+    [R] [OUT_OF_ORDER] Expected Seq #496, got #503 -> discarded, resent ACK #496.
+    [R] [OUT_OF_ORDER] Expected Seq #496, got #504 -> discarded, resent ACK #496.
+    [R] [OUT_OF_ORDER] Expected Seq #496, got #505 -> discarded, resent ACK #496.
+    [R] [OUT_OF_ORDER] Expected Seq #496, got #506 -> discarded, resent ACK #496.
+[ACK] Seq #496 confirmed
+    [R] [OUT_OF_ORDER] Expected Seq #497, got #507 -> discarded, resent ACK #497.
+    [R] [OUT_OF_ORDER] Expected Seq #497, got #508 -> discarded, resent ACK #497.
+    [R] [OUT_OF_ORDER] Expected Seq #497, got #509 -> discarded, resent ACK #497.
+    [R] [OUT_OF_ORDER] Expected Seq #497, got #510 -> discarded, resent ACK #497.
+[FAST_RTX] 3 dup ACKs for Seq #497 -> [RETRANSMIT] Seq #497 (ssthresh=2870, cwnd=5870)
+[ACK] Seq #497 confirmed
+[TIMEOUT] Seq #498 (RTO = 67.4 ms) -> [RETRANSMIT] Window Seq #498..#510 (cwnd reset to 1 MSS)
+[ACK] Seq #498 confirmed
+[ACK] Seq #499 confirmed
+[ACK] Seq #500 confirmed
+[ACK] Seq #501 confirmed
+[ACK] Seq #502 confirmed
+[ACK] Seq #503 confirmed
+[ACK] Seq #504 confirmed
+[ACK] Seq #505 confirmed
+[ACK] Seq #506 confirmed
+[ACK] Seq #507 confirmed
+[ACK] Seq #508 confirmed
+[ACK] Seq #509 confirmed
+[ACK] Seq #510 confirmed
+    [R] Saved recv_sample.bin (512000 bytes).
+[CONN] FIN -> ACK -> FIN -> ACK (TIME_WAIT -> CLOSED)
+Mode : gbn
+Status : OK
+File : sample.bin (512000 bytes)
+Packets Sent : 682 (Retransmissions: 170, FastRtx: 23, Timeouts: 21)
+Completion Time : 9.69 s
+Throughput : 68.71 KiB/s | Goodput: 51.59 KiB/s
+Final EstRTT : 62.2 ms | Final RTO: 67.2 ms
+Integrity : MATCH
+===== T6 =====
+Enter command: send sample.bin gbn 0 0 10 0.1
+[CONN] SYN -> SYN-ACK -> ACK (ESTABLISHED)
+[REORDER] Seq #6 delayed behind Seq #7
+    [R] [OUT_OF_ORDER] Expected Seq #6, got #7 -> discarded, resent ACK #6.
+    [R] [OUT_OF_ORDER] Expected Seq #7, got #8 -> discarded, resent ACK #7.
+    [R] [OUT_OF_ORDER] Expected Seq #7, got #9 -> discarded, resent ACK #7.
+    [R] [OUT_OF_ORDER] Expected Seq #7, got #10 -> discarded, resent ACK #7.
+    [R] [OUT_OF_ORDER] Expected Seq #7, got #11 -> discarded, resent ACK #7.
+    [R] [OUT_OF_ORDER] Expected Seq #7, got #12 -> discarded, resent ACK #7.
+    [R] [OUT_OF_ORDER] Expected Seq #7, got #13 -> discarded, resent ACK #7.
+[FAST_RTX] 3 dup ACKs for Seq #7 -> [RETRANSMIT] Seq #7 (ssthresh=3500, cwnd=6500)
+[ACK] Seq #7 confirmed
+    [R] [OUT_OF_ORDER] Expected Seq #8, got #14 -> discarded, resent ACK #8.
+    [R] [OUT_OF_ORDER] Expected Seq #8, got #15 -> discarded, resent ACK #8.
+[TIMEOUT] Seq #8 (RTO = 46.8 ms) -> [RETRANSMIT] Window Seq #8..#15 (cwnd reset to 1 MSS)
+[REORDER] Seq #9 delayed behind Seq #10
+    [R] [OUT_OF_ORDER] Expected Seq #9, got #10 -> discarded, resent ACK #9.
+    [R] [OUT_OF_ORDER] Expected Seq #10, got #11 -> discarded, resent ACK #10.
+    [R] [OUT_OF_ORDER] Expected Seq #10, got #12 -> discarded, resent ACK #10.
+    [R] [OUT_OF_ORDER] Expected Seq #10, got #13 -> discarded, resent ACK #10.
+    [R] [OUT_OF_ORDER] Expected Seq #10, got #14 -> discarded, resent ACK #10.
+    [R] [OUT_OF_ORDER] Expected Seq #10, got #15 -> discarded, resent ACK #10.
+[ACK] Seq #8 confirmed
+[ACK] Seq #9 confirmed
+[FAST_RTX] 3 dup ACKs for Seq #10 -> [RETRANSMIT] Seq #10 (ssthresh=1250, cwnd=4250)
+[ACK] Seq #10 confirmed
+[TIMEOUT] Seq #11 (RTO = 46.8 ms) -> [RETRANSMIT] Window Seq #11..#15 (cwnd reset to 1 MSS)
+[ACK] Seq #11 confirmed
+[ACK] Seq #12 confirmed
+[ACK] Seq #13 confirmed
+[ACK] Seq #14 confirmed
+[ACK] Seq #15 confirmed
+[REORDER] Seq #39 delayed behind Seq #40
+    [R] [OUT_OF_ORDER] Expected Seq #39, got #40 -> discarded, resent ACK #39.
+    [R] [OUT_OF_ORDER] Expected Seq #40, got #41 -> discarded, resent ACK #40.
+    [R] [OUT_OF_ORDER] Expected Seq #40, got #42 -> discarded, resent ACK #40.
+    [R] [OUT_OF_ORDER] Expected Seq #40, got #43 -> discarded, resent ACK #40.
+    [R] [OUT_OF_ORDER] Expected Seq #40, got #44 -> discarded, resent ACK #40.
+    [R] [OUT_OF_ORDER] Expected Seq #40, got #45 -> discarded, resent ACK #40.
+    [R] [OUT_OF_ORDER] Expected Seq #40, got #46 -> discarded, resent ACK #40.
+[FAST_RTX] 3 dup ACKs for Seq #40 -> [RETRANSMIT] Seq #40 (ssthresh=3918, cwnd=6918)
+    [R] [OUT_OF_ORDER] Expected Seq #41, got #47 -> discarded, resent ACK #41.
+    [R] [OUT_OF_ORDER] Expected Seq #41, got #48 -> discarded, resent ACK #41.
+[ACK] Seq #40 confirmed
+[TIMEOUT] Seq #41 (RTO = 35.8 ms) -> [RETRANSMIT] Window Seq #41..#48 (cwnd reset to 1 MSS)
+[ACK] Seq #41 confirmed
+[ACK] Seq #42 confirmed
+[ACK] Seq #43 confirmed
+[ACK] Seq #44 confirmed
+[ACK] Seq #45 confirmed
+[ACK] Seq #46 confirmed
+[ACK] Seq #47 confirmed
+[REORDER] Seq #50 delayed behind Seq #51
+[ACK] Seq #48 confirmed
+    [R] [OUT_OF_ORDER] Expected Seq #50, got #51 -> discarded, resent ACK #50.
+    [R] [OUT_OF_ORDER] Expected Seq #51, got #52 -> discarded, resent ACK #51.
+    [R] [OUT_OF_ORDER] Expected Seq #51, got #53 -> discarded, resent ACK #51.
+    [R] [OUT_OF_ORDER] Expected Seq #51, got #54 -> discarded, resent ACK #51.
+[FAST_RTX] 3 dup ACKs for Seq #51 -> [RETRANSMIT] Seq #51 (ssthresh=2394, cwnd=5394)
+    [R] [OUT_OF_ORDER] Expected Seq #52, got #55 -> discarded, resent ACK #52.
+[ACK] Seq #51 confirmed
+[TIMEOUT] Seq #52 (RTO = 35.7 ms) -> [RETRANSMIT] Window Seq #52..#55 (cwnd reset to 1 MSS)
+[ACK] Seq #52 confirmed
+[ACK] Seq #53 confirmed
+[ACK] Seq #54 confirmed
+[ACK] Seq #55 confirmed
+[REORDER] Seq #73 delayed behind Seq #74
+    [R] [OUT_OF_ORDER] Expected Seq #73, got #74 -> discarded, resent ACK #73.
+    [R] [OUT_OF_ORDER] Expected Seq #74, got #75 -> discarded, resent ACK #74.
+    [R] [OUT_OF_ORDER] Expected Seq #74, got #76 -> discarded, resent ACK #74.
+    [R] [OUT_OF_ORDER] Expected Seq #74, got #77 -> discarded, resent ACK #74.
+[FAST_RTX] 3 dup ACKs for Seq #74 -> [RETRANSMIT] Seq #74 (ssthresh=3438, cwnd=6438)
+    [R] [OUT_OF_ORDER] Expected Seq #74, got #78 -> discarded, resent ACK #74.
+    [R] [OUT_OF_ORDER] Expected Seq #74, got #79 -> discarded, resent ACK #74.
+    [R] [OUT_OF_ORDER] Expected Seq #75, got #80 -> discarded, resent ACK #75.
+[TIMEOUT] Seq #74 (RTO = 38.0 ms) -> [RETRANSMIT] Window Seq #74..#81 (cwnd reset to 1 MSS)
+    [R] [OUT_OF_ORDER] Expected Seq #75, got #81 -> discarded, resent ACK #75.
+[REORDER] Seq #78 delayed behind Seq #79
+[ACK] Seq #74 confirmed
+    [R] [DUPLICATE] Expected Seq #75, got #74 -> discarded, resent ACK #75.
+    [R] [OUT_OF_ORDER] Expected Seq #78, got #79 -> discarded, resent ACK #78.
+    [R] [OUT_OF_ORDER] Expected Seq #79, got #80 -> discarded, resent ACK #79.
+    [R] [OUT_OF_ORDER] Expected Seq #79, got #81 -> discarded, resent ACK #79.
+[FAST_RTX] 3 dup ACKs for Seq #75 -> [RETRANSMIT] Seq #75 (ssthresh=1000, cwnd=4000)
+[ACK] Seq #75 confirmed
+[ACK] Seq #76 confirmed
+[ACK] Seq #77 confirmed
+[ACK] Seq #78 confirmed
+    [R] [DUPLICATE] Expected Seq #79, got #75 -> discarded, resent ACK #79.
+[FAST_RTX] 3 dup ACKs for Seq #79 -> [RETRANSMIT] Seq #79 (ssthresh=1450, cwnd=4450)
+    [R] [OUT_OF_ORDER] Expected Seq #80, got #82 -> discarded, resent ACK #80.
+[ACK] Seq #79 confirmed
+[TIMEOUT] Seq #80 (RTO = 38.0 ms) -> [RETRANSMIT] Window Seq #80..#82 (cwnd reset to 1 MSS)
+[REORDER] Seq #80 delayed behind Seq #81
+    [R] [OUT_OF_ORDER] Expected Seq #80, got #81 -> discarded, resent ACK #80.
+    [R] [OUT_OF_ORDER] Expected Seq #81, got #82 -> discarded, resent ACK #81.
+[ACK] Seq #80 confirmed
+[TIMEOUT] Seq #81 (RTO = 38.0 ms) -> [RETRANSMIT] Window Seq #81..#82 (cwnd reset to 1 MSS)
+[ACK] Seq #81 confirmed
+[ACK] Seq #82 confirmed
+[REORDER] Seq #89 delayed behind Seq #90
+    [R] [OUT_OF_ORDER] Expected Seq #89, got #90 -> discarded, resent ACK #89.
+    [R] [OUT_OF_ORDER] Expected Seq #90, got #91 -> discarded, resent ACK #90.
+    [R] [OUT_OF_ORDER] Expected Seq #90, got #92 -> discarded, resent ACK #90.
+    [R] [OUT_OF_ORDER] Expected Seq #90, got #93 -> discarded, resent ACK #90.
+[FAST_RTX] 3 dup ACKs for Seq #90 -> [RETRANSMIT] Seq #90 (ssthresh=2284, cwnd=5284)
+    [R] [OUT_OF_ORDER] Expected Seq #91, got #94 -> discarded, resent ACK #91.
+[ACK] Seq #90 confirmed
+[TIMEOUT] Seq #91 (RTO = 36.4 ms) -> [RETRANSMIT] Window Seq #91..#94 (cwnd reset to 1 MSS)
+[ACK] Seq #91 confirmed
+[ACK] Seq #92 confirmed
+[ACK] Seq #93 confirmed
+[ACK] Seq #94 confirmed
+[REORDER] Seq #102 delayed behind Seq #103
+    [R] [OUT_OF_ORDER] Expected Seq #102, got #103 -> discarded, resent ACK #102.
+    [R] [OUT_OF_ORDER] Expected Seq #103, got #104 -> discarded, resent ACK #103.
+    [R] [OUT_OF_ORDER] Expected Seq #103, got #105 -> discarded, resent ACK #103.
+    [R] [OUT_OF_ORDER] Expected Seq #103, got #106 -> discarded, resent ACK #103.
+    [R] [OUT_OF_ORDER] Expected Seq #103, got #107 -> discarded, resent ACK #103.
+[FAST_RTX] 3 dup ACKs for Seq #103 -> [RETRANSMIT] Seq #103 (ssthresh=2598, cwnd=5598)
+    [R] [OUT_OF_ORDER] Expected Seq #104, got #108 -> discarded, resent ACK #104.
+[ACK] Seq #103 confirmed
+[TIMEOUT] Seq #104 (RTO = 36.3 ms) -> [RETRANSMIT] Window Seq #104..#108 (cwnd reset to 1 MSS)
+[ACK] Seq #104 confirmed
+[ACK] Seq #105 confirmed
+[ACK] Seq #106 confirmed
+[ACK] Seq #107 confirmed
+[ACK] Seq #108 confirmed
+[REORDER] Seq #110 delayed behind Seq #111
+    [R] [OUT_OF_ORDER] Expected Seq #110, got #111 -> discarded, resent ACK #110.
+[REORDER] Seq #113 delayed behind Seq #114
+    [R] [OUT_OF_ORDER] Expected Seq #111, got #112 -> discarded, resent ACK #111.
+    [R] [OUT_OF_ORDER] Expected Seq #111, got #114 -> discarded, resent ACK #111.
+    [R] [OUT_OF_ORDER] Expected Seq #111, got #113 -> discarded, resent ACK #111.
+[FAST_RTX] 3 dup ACKs for Seq #111 -> [RETRANSMIT] Seq #111 (ssthresh=2047, cwnd=5047)
+    [R] [OUT_OF_ORDER] Expected Seq #112, got #115 -> discarded, resent ACK #112.
+[ACK] Seq #111 confirmed
+[TIMEOUT] Seq #112 (RTO = 36.3 ms) -> [RETRANSMIT] Window Seq #112..#115 (cwnd reset to 1 MSS)
+[ACK] Seq #112 confirmed
+[ACK] Seq #113 confirmed
+[ACK] Seq #114 confirmed
+[ACK] Seq #115 confirmed
+[REORDER] Seq #121 delayed behind Seq #122
+    [R] [OUT_OF_ORDER] Expected Seq #121, got #122 -> discarded, resent ACK #121.
+    [R] [OUT_OF_ORDER] Expected Seq #122, got #123 -> discarded, resent ACK #122.
+    [R] [OUT_OF_ORDER] Expected Seq #122, got #124 -> discarded, resent ACK #122.
+    [R] [OUT_OF_ORDER] Expected Seq #122, got #125 -> discarded, resent ACK #122.
+[FAST_RTX] 3 dup ACKs for Seq #122 -> [RETRANSMIT] Seq #122 (ssthresh=2394, cwnd=5394)
+    [R] [OUT_OF_ORDER] Expected Seq #123, got #126 -> discarded, resent ACK #123.
+[ACK] Seq #122 confirmed
+[TIMEOUT] Seq #123 (RTO = 36.3 ms) -> [RETRANSMIT] Window Seq #123..#126 (cwnd reset to 1 MSS)
+[ACK] Seq #123 confirmed
+[ACK] Seq #124 confirmed
+[ACK] Seq #125 confirmed
+[ACK] Seq #126 confirmed
+[REORDER] Seq #152 delayed behind Seq #153
+    [R] [OUT_OF_ORDER] Expected Seq #152, got #153 -> discarded, resent ACK #152.
+    [R] [OUT_OF_ORDER] Expected Seq #153, got #154 -> discarded, resent ACK #153.
+    [R] [OUT_OF_ORDER] Expected Seq #153, got #155 -> discarded, resent ACK #153.
+    [R] [OUT_OF_ORDER] Expected Seq #153, got #156 -> discarded, resent ACK #153.
+    [R] [OUT_OF_ORDER] Expected Seq #153, got #157 -> discarded, resent ACK #153.
+    [R] [OUT_OF_ORDER] Expected Seq #153, got #158 -> discarded, resent ACK #153.
+    [R] [OUT_OF_ORDER] Expected Seq #153, got #159 -> discarded, resent ACK #153.
+[FAST_RTX] 3 dup ACKs for Seq #153 -> [RETRANSMIT] Seq #153 (ssthresh=3982, cwnd=6982)
+    [R] [OUT_OF_ORDER] Expected Seq #154, got #160 -> discarded, resent ACK #154.
+    [R] [OUT_OF_ORDER] Expected Seq #154, got #161 -> discarded, resent ACK #154.
+[ACK] Seq #153 confirmed
+[TIMEOUT] Seq #154 (RTO = 35.9 ms) -> [RETRANSMIT] Window Seq #154..#161 (cwnd reset to 1 MSS)
+[REORDER] Seq #155 delayed behind Seq #156
+[REORDER] Seq #159 delayed behind Seq #160
+    [R] [OUT_OF_ORDER] Expected Seq #155, got #156 -> discarded, resent ACK #155.
+    [R] [OUT_OF_ORDER] Expected Seq #156, got #157 -> discarded, resent ACK #156.
+    [R] [OUT_OF_ORDER] Expected Seq #156, got #158 -> discarded, resent ACK #156.
+    [R] [OUT_OF_ORDER] Expected Seq #156, got #160 -> discarded, resent ACK #156.
+    [R] [OUT_OF_ORDER] Expected Seq #156, got #159 -> discarded, resent ACK #156.
+    [R] [OUT_OF_ORDER] Expected Seq #156, got #161 -> discarded, resent ACK #156.
+[ACK] Seq #154 confirmed
+[ACK] Seq #155 confirmed
+[FAST_RTX] 3 dup ACKs for Seq #156 -> [RETRANSMIT] Seq #156 (ssthresh=1250, cwnd=4250)
+[TIMEOUT] Seq #156 (RTO = 35.9 ms) -> [RETRANSMIT] Window Seq #156..#161 (cwnd reset to 1 MSS)
+[REORDER] Seq #158 delayed behind Seq #159
+[ACK] Seq #156 confirmed
+    [R] [DUPLICATE] Expected Seq #157, got #156 -> discarded, resent ACK #157.
+    [R] [OUT_OF_ORDER] Expected Seq #158, got #159 -> discarded, resent ACK #158.
+    [R] [OUT_OF_ORDER] Expected Seq #159, got #160 -> discarded, resent ACK #159.
+    [R] [OUT_OF_ORDER] Expected Seq #159, got #161 -> discarded, resent ACK #159.
+[ACK] Seq #157 confirmed
+[ACK] Seq #158 confirmed
+    [R] [OUT_OF_ORDER] Expected Seq #159, got #162 -> discarded, resent ACK #159.
+[FAST_RTX] 3 dup ACKs for Seq #159 -> [RETRANSMIT] Seq #159 (ssthresh=2000, cwnd=5000)
+    [R] [OUT_OF_ORDER] Expected Seq #160, got #163 -> discarded, resent ACK #160.
+[ACK] Seq #159 confirmed
+[TIMEOUT] Seq #160 (RTO = 35.9 ms) -> [RETRANSMIT] Window Seq #160..#163 (cwnd reset to 1 MSS)
+[ACK] Seq #160 confirmed
+[ACK] Seq #161 confirmed
+[ACK] Seq #162 confirmed
+[ACK] Seq #163 confirmed
+[REORDER] Seq #169 delayed behind Seq #170
+    [R] [OUT_OF_ORDER] Expected Seq #169, got #170 -> discarded, resent ACK #169.
+    [R] [OUT_OF_ORDER] Expected Seq #170, got #171 -> discarded, resent ACK #170.
+    [R] [OUT_OF_ORDER] Expected Seq #170, got #172 -> discarded, resent ACK #170.
+    [R] [OUT_OF_ORDER] Expected Seq #170, got #173 -> discarded, resent ACK #170.
+[FAST_RTX] 3 dup ACKs for Seq #170 -> [RETRANSMIT] Seq #170 (ssthresh=2394, cwnd=5394)
+[REORDER] Seq #170 delayed behind Seq #174
+    [R] [OUT_OF_ORDER] Expected Seq #170, got #174 -> discarded, resent ACK #170.
+[ACK] Seq #170 confirmed
+    [R] [OUT_OF_ORDER] Expected Seq #171, got #175 -> discarded, resent ACK #171.
+[TIMEOUT] Seq #171 (RTO = 36.3 ms) -> [RETRANSMIT] Window Seq #171..#175 (cwnd reset to 1 MSS)
+[REORDER] Seq #173 delayed behind Seq #174
+    [R] [OUT_OF_ORDER] Expected Seq #173, got #174 -> discarded, resent ACK #173.
+    [R] [OUT_OF_ORDER] Expected Seq #174, got #175 -> discarded, resent ACK #174.
+[ACK] Seq #171 confirmed
+[ACK] Seq #172 confirmed
+[ACK] Seq #173 confirmed
+[TIMEOUT] Seq #174 (RTO = 36.3 ms) -> [RETRANSMIT] Window Seq #174..#175 (cwnd reset to 1 MSS)
+[ACK] Seq #174 confirmed
+[ACK] Seq #175 confirmed
+[REORDER] Seq #182 delayed behind Seq #183
+    [R] [OUT_OF_ORDER] Expected Seq #182, got #183 -> discarded, resent ACK #182.
+    [R] [OUT_OF_ORDER] Expected Seq #183, got #184 -> discarded, resent ACK #183.
+    [R] [OUT_OF_ORDER] Expected Seq #183, got #185 -> discarded, resent ACK #183.
+    [R] [OUT_OF_ORDER] Expected Seq #183, got #186 -> discarded, resent ACK #183.
+[TIMEOUT] Seq #183 (RTO = 36.5 ms) -> [RETRANSMIT] Window Seq #183..#186 (cwnd reset to 1 MSS)
+[REORDER] Seq #183 delayed behind Seq #184
+    [R] [OUT_OF_ORDER] Expected Seq #183, got #184 -> discarded, resent ACK #183.
+    [R] [OUT_OF_ORDER] Expected Seq #184, got #185 -> discarded, resent ACK #184.
+    [R] [OUT_OF_ORDER] Expected Seq #184, got #186 -> discarded, resent ACK #184.
+[ACK] Seq #183 confirmed
+[TIMEOUT] Seq #184 (RTO = 36.5 ms) -> [RETRANSMIT] Window Seq #184..#186 (cwnd reset to 1 MSS)
+[ACK] Seq #184 confirmed
+[ACK] Seq #185 confirmed
+[ACK] Seq #186 confirmed
+[REORDER] Seq #190 delayed behind Seq #191
+    [R] [OUT_OF_ORDER] Expected Seq #190, got #191 -> discarded, resent ACK #190.
+    [R] [OUT_OF_ORDER] Expected Seq #191, got #192 -> discarded, resent ACK #191.
+    [R] [OUT_OF_ORDER] Expected Seq #191, got #193 -> discarded, resent ACK #191.
+    [R] [OUT_OF_ORDER] Expected Seq #191, got #194 -> discarded, resent ACK #191.
+[FAST_RTX] 3 dup ACKs for Seq #191 -> [RETRANSMIT] Seq #191 (ssthresh=2047, cwnd=5047)
+[REORDER] Seq #191 delayed behind Seq #195
+    [R] [OUT_OF_ORDER] Expected Seq #191, got #195 -> discarded, resent ACK #191.
+[ACK] Seq #191 confirmed
+    [R] [OUT_OF_ORDER] Expected Seq #192, got #196 -> discarded, resent ACK #192.
+[TIMEOUT] Seq #192 (RTO = 36.2 ms) -> [RETRANSMIT] Window Seq #192..#196 (cwnd reset to 1 MSS)
+[ACK] Seq #192 confirmed
+[ACK] Seq #193 confirmed
+[ACK] Seq #194 confirmed
+[ACK] Seq #195 confirmed
+[ACK] Seq #196 confirmed
+[REORDER] Seq #225 delayed behind Seq #226
+    [R] [OUT_OF_ORDER] Expected Seq #225, got #226 -> discarded, resent ACK #225.
+    [R] [OUT_OF_ORDER] Expected Seq #226, got #227 -> discarded, resent ACK #226.
+    [R] [OUT_OF_ORDER] Expected Seq #226, got #228 -> discarded, resent ACK #226.
+    [R] [OUT_OF_ORDER] Expected Seq #226, got #229 -> discarded, resent ACK #226.
+    [R] [OUT_OF_ORDER] Expected Seq #226, got #230 -> discarded, resent ACK #226.
+    [R] [OUT_OF_ORDER] Expected Seq #226, got #231 -> discarded, resent ACK #226.
+    [R] [OUT_OF_ORDER] Expected Seq #226, got #232 -> discarded, resent ACK #226.
+    [R] [OUT_OF_ORDER] Expected Seq #226, got #233 -> discarded, resent ACK #226.
+[FAST_RTX] 3 dup ACKs for Seq #226 -> [RETRANSMIT] Seq #226 (ssthresh=4228, cwnd=7228)
+[REORDER] Seq #234 delayed behind Seq #235
+    [R] [OUT_OF_ORDER] Expected Seq #227, got #235 -> discarded, resent ACK #227.
+    [R] [OUT_OF_ORDER] Expected Seq #227, got #234 -> discarded, resent ACK #227.
+    [R] [OUT_OF_ORDER] Expected Seq #227, got #236 -> discarded, resent ACK #227.
+[ACK] Seq #226 confirmed
+[FAST_RTX] 3 dup ACKs for Seq #227 -> [RETRANSMIT] Seq #227 (ssthresh=2114, cwnd=5114)
+[TIMEOUT] Seq #227 (RTO = 36.6 ms) -> [RETRANSMIT] Window Seq #227..#236 (cwnd reset to 1 MSS)
+[REORDER] Seq #235 delayed behind Seq #236
+[ACK] Seq #227 confirmed
+    [R] [DUPLICATE] Expected Seq #228, got #227 -> discarded, resent ACK #228.
+    [R] [OUT_OF_ORDER] Expected Seq #235, got #236 -> discarded, resent ACK #235.
+[ACK] Seq #228 confirmed
+[ACK] Seq #229 confirmed
+[ACK] Seq #230 confirmed
+[ACK] Seq #231 confirmed
+[ACK] Seq #232 confirmed
+[ACK] Seq #233 confirmed
+[ACK] Seq #234 confirmed
+[ACK] Seq #235 confirmed
+    [R] [OUT_OF_ORDER] Expected Seq #236, got #237 -> discarded, resent ACK #236.
+    [R] [OUT_OF_ORDER] Expected Seq #236, got #238 -> discarded, resent ACK #236.
+    [R] [OUT_OF_ORDER] Expected Seq #236, got #239 -> discarded, resent ACK #236.
+[FAST_RTX] 3 dup ACKs for Seq #236 -> [RETRANSMIT] Seq #236 (ssthresh=2423, cwnd=5423)
+[REORDER] Seq #236 delayed behind Seq #240
+    [R] [OUT_OF_ORDER] Expected Seq #236, got #240 -> discarded, resent ACK #236.
+[ACK] Seq #236 confirmed
+    [R] [OUT_OF_ORDER] Expected Seq #237, got #241 -> discarded, resent ACK #237.
+[TIMEOUT] Seq #237 (RTO = 36.6 ms) -> [RETRANSMIT] Window Seq #237..#241 (cwnd reset to 1 MSS)
+[REORDER] Seq #237 delayed behind Seq #238
+    [R] [OUT_OF_ORDER] Expected Seq #237, got #238 -> discarded, resent ACK #237.
+    [R] [OUT_OF_ORDER] Expected Seq #238, got #239 -> discarded, resent ACK #238.
+    [R] [OUT_OF_ORDER] Expected Seq #238, got #240 -> discarded, resent ACK #238.
+    [R] [OUT_OF_ORDER] Expected Seq #238, got #241 -> discarded, resent ACK #238.
+[ACK] Seq #237 confirmed
+[FAST_RTX] 3 dup ACKs for Seq #238 -> [RETRANSMIT] Seq #238 (ssthresh=1000, cwnd=4000)
+[ACK] Seq #238 confirmed
+[TIMEOUT] Seq #239 (RTO = 36.6 ms) -> [RETRANSMIT] Window Seq #239..#241 (cwnd reset to 1 MSS)
+[ACK] Seq #239 confirmed
+[ACK] Seq #240 confirmed
+[ACK] Seq #241 confirmed
+[REORDER] Seq #257 delayed behind Seq #258
+    [R] [OUT_OF_ORDER] Expected Seq #257, got #258 -> discarded, resent ACK #257.
+    [R] [OUT_OF_ORDER] Expected Seq #258, got #259 -> discarded, resent ACK #258.
+    [R] [OUT_OF_ORDER] Expected Seq #258, got #260 -> discarded, resent ACK #258.
+    [R] [OUT_OF_ORDER] Expected Seq #258, got #261 -> discarded, resent ACK #258.
+[FAST_RTX] 3 dup ACKs for Seq #258 -> [RETRANSMIT] Seq #258 (ssthresh=3210, cwnd=6210)
+[REORDER] Seq #263 delayed behind Seq #258
+    [R] [OUT_OF_ORDER] Expected Seq #258, got #262 -> discarded, resent ACK #258.
+    [R] [OUT_OF_ORDER] Expected Seq #259, got #263 -> discarded, resent ACK #259.
+[ACK] Seq #258 confirmed
+    [R] [OUT_OF_ORDER] Expected Seq #259, got #264 -> discarded, resent ACK #259.
+[TIMEOUT] Seq #259 (RTO = 36.4 ms) -> [RETRANSMIT] Window Seq #259..#264 (cwnd reset to 1 MSS)
+[REORDER] Seq #259 delayed behind Seq #260
+    [R] [OUT_OF_ORDER] Expected Seq #259, got #260 -> discarded, resent ACK #259.
+    [R] [OUT_OF_ORDER] Expected Seq #260, got #261 -> discarded, resent ACK #260.
+    [R] [OUT_OF_ORDER] Expected Seq #260, got #262 -> discarded, resent ACK #260.
+    [R] [OUT_OF_ORDER] Expected Seq #260, got #263 -> discarded, resent ACK #260.
+    [R] [OUT_OF_ORDER] Expected Seq #260, got #264 -> discarded, resent ACK #260.
+[ACK] Seq #259 confirmed
+[FAST_RTX] 3 dup ACKs for Seq #260 -> [RETRANSMIT] Seq #260 (ssthresh=1000, cwnd=4000)
+[ACK] Seq #260 confirmed
+[TIMEOUT] Seq #261 (RTO = 36.4 ms) -> [RETRANSMIT] Window Seq #261..#264 (cwnd reset to 1 MSS)
+[ACK] Seq #261 confirmed
+[ACK] Seq #262 confirmed
+[ACK] Seq #263 confirmed
+[ACK] Seq #264 confirmed
+[REORDER] Seq #278 delayed behind Seq #279
+    [R] [OUT_OF_ORDER] Expected Seq #278, got #279 -> discarded, resent ACK #278.
+    [R] [OUT_OF_ORDER] Expected Seq #279, got #280 -> discarded, resent ACK #279.
+    [R] [OUT_OF_ORDER] Expected Seq #279, got #281 -> discarded, resent ACK #279.
+    [R] [OUT_OF_ORDER] Expected Seq #279, got #282 -> discarded, resent ACK #279.
+    [R] [OUT_OF_ORDER] Expected Seq #279, got #283 -> discarded, resent ACK #279.
+    [R] [OUT_OF_ORDER] Expected Seq #279, got #284 -> discarded, resent ACK #279.
+[FAST_RTX] 3 dup ACKs for Seq #279 -> [RETRANSMIT] Seq #279 (ssthresh=3130, cwnd=6130)
+    [R] [OUT_OF_ORDER] Expected Seq #280, got #285 -> discarded, resent ACK #280.
+    [R] [OUT_OF_ORDER] Expected Seq #280, got #286 -> discarded, resent ACK #280.
+[ACK] Seq #279 confirmed
+[TIMEOUT] Seq #280 (RTO = 36.5 ms) -> [RETRANSMIT] Window Seq #280..#286 (cwnd reset to 1 MSS)
+[ACK] Seq #280 confirmed
+[ACK] Seq #281 confirmed
+[ACK] Seq #282 confirmed
+[ACK] Seq #283 confirmed
+[ACK] Seq #284 confirmed
+[ACK] Seq #285 confirmed
+[ACK] Seq #286 confirmed
+[REORDER] Seq #288 delayed behind Seq #289
+    [R] [OUT_OF_ORDER] Expected Seq #288, got #289 -> discarded, resent ACK #288.
+    [R] [OUT_OF_ORDER] Expected Seq #289, got #290 -> discarded, resent ACK #289.
+    [R] [OUT_OF_ORDER] Expected Seq #289, got #291 -> discarded, resent ACK #289.
+    [R] [OUT_OF_ORDER] Expected Seq #289, got #292 -> discarded, resent ACK #289.
+[FAST_RTX] 3 dup ACKs for Seq #289 -> [RETRANSMIT] Seq #289 (ssthresh=2284, cwnd=5284)
+[REORDER] Seq #289 delayed behind Seq #293
+    [R] [OUT_OF_ORDER] Expected Seq #289, got #293 -> discarded, resent ACK #289.
+[ACK] Seq #289 confirmed
+    [R] [OUT_OF_ORDER] Expected Seq #290, got #294 -> discarded, resent ACK #290.
+[TIMEOUT] Seq #290 (RTO = 36.3 ms) -> [RETRANSMIT] Window Seq #290..#294 (cwnd reset to 1 MSS)
+[ACK] Seq #290 confirmed
+[ACK] Seq #291 confirmed
+[ACK] Seq #292 confirmed
+[ACK] Seq #293 confirmed
+[REORDER] Seq #295 delayed behind Seq #296
+[ACK] Seq #294 confirmed
+    [R] [OUT_OF_ORDER] Expected Seq #295, got #296 -> discarded, resent ACK #295.
+    [R] [OUT_OF_ORDER] Expected Seq #296, got #297 -> discarded, resent ACK #296.
+    [R] [OUT_OF_ORDER] Expected Seq #296, got #298 -> discarded, resent ACK #296.
+[TIMEOUT] Seq #296 (RTO = 36.3 ms) -> [RETRANSMIT] Window Seq #296..#298 (cwnd reset to 1 MSS)
+[ACK] Seq #296 confirmed
+[ACK] Seq #297 confirmed
+[ACK] Seq #298 confirmed
+[REORDER] Seq #324 delayed behind Seq #325
+    [R] [OUT_OF_ORDER] Expected Seq #324, got #325 -> discarded, resent ACK #324.
+    [R] [OUT_OF_ORDER] Expected Seq #325, got #326 -> discarded, resent ACK #325.
+[REORDER] Seq #328 delayed behind Seq #329
+    [R] [OUT_OF_ORDER] Expected Seq #325, got #327 -> discarded, resent ACK #325.
+    [R] [OUT_OF_ORDER] Expected Seq #325, got #329 -> discarded, resent ACK #325.
+    [R] [OUT_OF_ORDER] Expected Seq #325, got #328 -> discarded, resent ACK #325.
+    [R] [OUT_OF_ORDER] Expected Seq #325, got #330 -> discarded, resent ACK #325.
+    [R] [OUT_OF_ORDER] Expected Seq #325, got #331 -> discarded, resent ACK #325.
+[FAST_RTX] 3 dup ACKs for Seq #325 -> [RETRANSMIT] Seq #325 (ssthresh=3918, cwnd=6918)
+[REORDER] Seq #325 delayed behind Seq #332
+    [R] [OUT_OF_ORDER] Expected Seq #325, got #332 -> discarded, resent ACK #325.
+    [R] [OUT_OF_ORDER] Expected Seq #326, got #333 -> discarded, resent ACK #326.
+[ACK] Seq #325 confirmed
+    [R] [OUT_OF_ORDER] Expected Seq #326, got #334 -> discarded, resent ACK #326.
+[TIMEOUT] Seq #326 (RTO = 44.0 ms) -> [RETRANSMIT] Window Seq #326..#334 (cwnd reset to 1 MSS)
+[ACK] Seq #326 confirmed
+[ACK] Seq #327 confirmed
+[ACK] Seq #328 confirmed
+[ACK] Seq #329 confirmed
+[ACK] Seq #330 confirmed
+[ACK] Seq #331 confirmed
+[ACK] Seq #332 confirmed
+[ACK] Seq #333 confirmed
+[REORDER] Seq #336 delayed behind Seq #337
+[ACK] Seq #334 confirmed
+    [R] [OUT_OF_ORDER] Expected Seq #336, got #337 -> discarded, resent ACK #336.
+    [R] [OUT_OF_ORDER] Expected Seq #337, got #338 -> discarded, resent ACK #337.
+    [R] [OUT_OF_ORDER] Expected Seq #337, got #339 -> discarded, resent ACK #337.
+    [R] [OUT_OF_ORDER] Expected Seq #337, got #340 -> discarded, resent ACK #337.
+[FAST_RTX] 3 dup ACKs for Seq #337 -> [RETRANSMIT] Seq #337 (ssthresh=2498, cwnd=5498)
+    [R] [OUT_OF_ORDER] Expected Seq #338, got #341 -> discarded, resent ACK #338.
+[ACK] Seq #337 confirmed
+[TIMEOUT] Seq #338 (RTO = 44.9 ms) -> [RETRANSMIT] Window Seq #338..#341 (cwnd reset to 1 MSS)
+[ACK] Seq #338 confirmed
+[ACK] Seq #339 confirmed
+[ACK] Seq #340 confirmed
+[ACK] Seq #341 confirmed
+[REORDER] Seq #351 delayed behind Seq #352
+    [R] [OUT_OF_ORDER] Expected Seq #351, got #352 -> discarded, resent ACK #351.
+    [R] [OUT_OF_ORDER] Expected Seq #352, got #353 -> discarded, resent ACK #352.
+    [R] [OUT_OF_ORDER] Expected Seq #352, got #354 -> discarded, resent ACK #352.
+    [R] [OUT_OF_ORDER] Expected Seq #352, got #355 -> discarded, resent ACK #352.
+    [R] [OUT_OF_ORDER] Expected Seq #352, got #356 -> discarded, resent ACK #352.
+[FAST_RTX] 3 dup ACKs for Seq #352 -> [RETRANSMIT] Seq #352 (ssthresh=2787, cwnd=5787)
+[ACK] Seq #352 confirmed
+    [R] [OUT_OF_ORDER] Expected Seq #353, got #357 -> discarded, resent ACK #353.
+[TIMEOUT] Seq #353 (RTO = 39.3 ms) -> [RETRANSMIT] Window Seq #353..#357 (cwnd reset to 1 MSS)
+[REORDER] Seq #356 delayed behind Seq #357
+    [R] [OUT_OF_ORDER] Expected Seq #356, got #357 -> discarded, resent ACK #356.
+[ACK] Seq #353 confirmed
+[ACK] Seq #354 confirmed
+[ACK] Seq #355 confirmed
+[ACK] Seq #356 confirmed
+    [R] [OUT_OF_ORDER] Expected Seq #357, got #358 -> discarded, resent ACK #357.
+    [R] [OUT_OF_ORDER] Expected Seq #357, got #359 -> discarded, resent ACK #357.
+[TIMEOUT] Seq #357 (RTO = 39.3 ms) -> [RETRANSMIT] Window Seq #357..#359 (cwnd reset to 1 MSS)
+[ACK] Seq #357 confirmed
+[ACK] Seq #358 confirmed
+[ACK] Seq #359 confirmed
+[REORDER] Seq #378 delayed behind Seq #379
+    [R] [OUT_OF_ORDER] Expected Seq #378, got #379 -> discarded, resent ACK #378.
+    [R] [OUT_OF_ORDER] Expected Seq #379, got #380 -> discarded, resent ACK #379.
+    [R] [OUT_OF_ORDER] Expected Seq #379, got #381 -> discarded, resent ACK #379.
+    [R] [OUT_OF_ORDER] Expected Seq #379, got #382 -> discarded, resent ACK #379.
+    [R] [OUT_OF_ORDER] Expected Seq #379, got #383 -> discarded, resent ACK #379.
+    [R] [OUT_OF_ORDER] Expected Seq #379, got #384 -> discarded, resent ACK #379.
+[FAST_RTX] 3 dup ACKs for Seq #379 -> [RETRANSMIT] Seq #379 (ssthresh=3438, cwnd=6438)
+    [R] [OUT_OF_ORDER] Expected Seq #380, got #385 -> discarded, resent ACK #380.
+    [R] [OUT_OF_ORDER] Expected Seq #380, got #386 -> discarded, resent ACK #380.
+[ACK] Seq #379 confirmed
+[TIMEOUT] Seq #380 (RTO = 36.5 ms) -> [RETRANSMIT] Window Seq #380..#386 (cwnd reset to 1 MSS)
+[REORDER] Seq #384 delayed behind Seq #385
+    [R] [OUT_OF_ORDER] Expected Seq #384, got #385 -> discarded, resent ACK #384.
+    [R] [OUT_OF_ORDER] Expected Seq #385, got #386 -> discarded, resent ACK #385.
+[ACK] Seq #380 confirmed
+[ACK] Seq #381 confirmed
+[ACK] Seq #382 confirmed
+[ACK] Seq #383 confirmed
+[ACK] Seq #384 confirmed
+    [R] [OUT_OF_ORDER] Expected Seq #385, got #387 -> discarded, resent ACK #385.
+[TIMEOUT] Seq #385 (RTO = 36.5 ms) -> [RETRANSMIT] Window Seq #385..#387 (cwnd reset to 1 MSS)
+[ACK] Seq #385 confirmed
+[ACK] Seq #386 confirmed
+[ACK] Seq #387 confirmed
+[REORDER] Seq #398 delayed behind Seq #399
+[REORDER] Seq #400 delayed behind Seq #401
+    [R] [OUT_OF_ORDER] Expected Seq #398, got #399 -> discarded, resent ACK #398.
+    [R] [OUT_OF_ORDER] Expected Seq #399, got #401 -> discarded, resent ACK #399.
+    [R] [OUT_OF_ORDER] Expected Seq #399, got #400 -> discarded, resent ACK #399.
+    [R] [OUT_OF_ORDER] Expected Seq #399, got #402 -> discarded, resent ACK #399.
+    [R] [OUT_OF_ORDER] Expected Seq #399, got #403 -> discarded, resent ACK #399.
+[FAST_RTX] 3 dup ACKs for Seq #399 -> [RETRANSMIT] Seq #399 (ssthresh=2787, cwnd=5787)
+    [R] [OUT_OF_ORDER] Expected Seq #400, got #404 -> discarded, resent ACK #400.
+[ACK] Seq #399 confirmed
+[TIMEOUT] Seq #400 (RTO = 36.6 ms) -> [RETRANSMIT] Window Seq #400..#404 (cwnd reset to 1 MSS)
+[ACK] Seq #400 confirmed
+[ACK] Seq #401 confirmed
+[ACK] Seq #402 confirmed
+[ACK] Seq #403 confirmed
+[ACK] Seq #404 confirmed
+[REORDER] Seq #434 delayed behind Seq #435
+    [R] [OUT_OF_ORDER] Expected Seq #434, got #435 -> discarded, resent ACK #434.
+    [R] [OUT_OF_ORDER] Expected Seq #435, got #436 -> discarded, resent ACK #435.
+    [R] [OUT_OF_ORDER] Expected Seq #435, got #437 -> discarded, resent ACK #435.
+    [R] [OUT_OF_ORDER] Expected Seq #435, got #438 -> discarded, resent ACK #435.
+[FAST_RTX] 3 dup ACKs for Seq #435 -> [RETRANSMIT] Seq #435 (ssthresh=4287, cwnd=7287)
+    [R] [OUT_OF_ORDER] Expected Seq #435, got #439 -> discarded, resent ACK #435.
+    [R] [OUT_OF_ORDER] Expected Seq #435, got #440 -> discarded, resent ACK #435.
+    [R] [OUT_OF_ORDER] Expected Seq #435, got #441 -> discarded, resent ACK #435.
+    [R] [OUT_OF_ORDER] Expected Seq #435, got #442 -> discarded, resent ACK #435.
+[ACK] Seq #435 confirmed
+    [R] [OUT_OF_ORDER] Expected Seq #436, got #443 -> discarded, resent ACK #436.
+    [R] [OUT_OF_ORDER] Expected Seq #436, got #444 -> discarded, resent ACK #436.
+    [R] [OUT_OF_ORDER] Expected Seq #436, got #445 -> discarded, resent ACK #436.
+[FAST_RTX] 3 dup ACKs for Seq #436 -> [RETRANSMIT] Seq #436 (ssthresh=2143, cwnd=5143)
+[ACK] Seq #436 confirmed
+[TIMEOUT] Seq #437 (RTO = 42.8 ms) -> [RETRANSMIT] Window Seq #437..#445 (cwnd reset to 1 MSS)
+[REORDER] Seq #437 delayed behind Seq #438
+    [R] [OUT_OF_ORDER] Expected Seq #437, got #438 -> discarded, resent ACK #437.
+    [R] [OUT_OF_ORDER] Expected Seq #438, got #439 -> discarded, resent ACK #438.
+    [R] [OUT_OF_ORDER] Expected Seq #438, got #440 -> discarded, resent ACK #438.
+    [R] [OUT_OF_ORDER] Expected Seq #438, got #441 -> discarded, resent ACK #438.
+    [R] [OUT_OF_ORDER] Expected Seq #438, got #442 -> discarded, resent ACK #438.
+    [R] [OUT_OF_ORDER] Expected Seq #438, got #443 -> discarded, resent ACK #438.
+    [R] [OUT_OF_ORDER] Expected Seq #438, got #444 -> discarded, resent ACK #438.
+    [R] [OUT_OF_ORDER] Expected Seq #438, got #445 -> discarded, resent ACK #438.
+[ACK] Seq #437 confirmed
+[FAST_RTX] 3 dup ACKs for Seq #438 -> [RETRANSMIT] Seq #438 (ssthresh=1000, cwnd=4000)
+[ACK] Seq #438 confirmed
+[TIMEOUT] Seq #439 (RTO = 42.8 ms) -> [RETRANSMIT] Window Seq #439..#445 (cwnd reset to 1 MSS)
+[ACK] Seq #439 confirmed
+[ACK] Seq #440 confirmed
+[ACK] Seq #441 confirmed
+[ACK] Seq #442 confirmed
+[ACK] Seq #443 confirmed
+[ACK] Seq #444 confirmed
+[ACK] Seq #445 confirmed
+[REORDER] Seq #452 delayed behind Seq #453
+    [R] [OUT_OF_ORDER] Expected Seq #452, got #453 -> discarded, resent ACK #452.
+    [R] [OUT_OF_ORDER] Expected Seq #453, got #454 -> discarded, resent ACK #453.
+    [R] [OUT_OF_ORDER] Expected Seq #453, got #455 -> discarded, resent ACK #453.
+    [R] [OUT_OF_ORDER] Expected Seq #453, got #456 -> discarded, resent ACK #453.
+    [R] [OUT_OF_ORDER] Expected Seq #453, got #457 -> discarded, resent ACK #453.
+[FAST_RTX] 3 dup ACKs for Seq #453 -> [RETRANSMIT] Seq #453 (ssthresh=2787, cwnd=5787)
+    [R] [OUT_OF_ORDER] Expected Seq #454, got #458 -> discarded, resent ACK #454.
+[ACK] Seq #453 confirmed
+[TIMEOUT] Seq #454 (RTO = 36.9 ms) -> [RETRANSMIT] Window Seq #454..#458 (cwnd reset to 1 MSS)
+[REORDER] Seq #457 delayed behind Seq #458
+    [R] [OUT_OF_ORDER] Expected Seq #457, got #458 -> discarded, resent ACK #457.
+[ACK] Seq #454 confirmed
+[ACK] Seq #455 confirmed
+[ACK] Seq #456 confirmed
+[ACK] Seq #457 confirmed
+    [R] [OUT_OF_ORDER] Expected Seq #458, got #459 -> discarded, resent ACK #458.
+    [R] [OUT_OF_ORDER] Expected Seq #458, got #460 -> discarded, resent ACK #458.
+[TIMEOUT] Seq #458 (RTO = 36.9 ms) -> [RETRANSMIT] Window Seq #458..#460 (cwnd reset to 1 MSS)
+[REORDER] Seq #458 delayed behind Seq #459
+    [R] [OUT_OF_ORDER] Expected Seq #458, got #459 -> discarded, resent ACK #458.
+    [R] [OUT_OF_ORDER] Expected Seq #459, got #460 -> discarded, resent ACK #459.
+[ACK] Seq #458 confirmed
+[TIMEOUT] Seq #459 (RTO = 36.9 ms) -> [RETRANSMIT] Window Seq #459..#460 (cwnd reset to 1 MSS)
+[ACK] Seq #459 confirmed
+[ACK] Seq #460 confirmed
+[REORDER] Seq #464 delayed behind Seq #465
+    [R] [OUT_OF_ORDER] Expected Seq #464, got #465 -> discarded, resent ACK #464.
+    [R] [OUT_OF_ORDER] Expected Seq #465, got #466 -> discarded, resent ACK #465.
+    [R] [OUT_OF_ORDER] Expected Seq #465, got #467 -> discarded, resent ACK #465.
+[TIMEOUT] Seq #465 (RTO = 36.9 ms) -> [RETRANSMIT] Window Seq #465..#467 (cwnd reset to 1 MSS)
+[ACK] Seq #465 confirmed
+[ACK] Seq #466 confirmed
+[ACK] Seq #467 confirmed
+[REORDER] Seq #488 delayed behind Seq #489
+    [R] [OUT_OF_ORDER] Expected Seq #488, got #489 -> discarded, resent ACK #488.
+    [R] [OUT_OF_ORDER] Expected Seq #489, got #490 -> discarded, resent ACK #489.
+    [R] [OUT_OF_ORDER] Expected Seq #489, got #491 -> discarded, resent ACK #489.
+    [R] [OUT_OF_ORDER] Expected Seq #489, got #492 -> discarded, resent ACK #489.
+    [R] [OUT_OF_ORDER] Expected Seq #489, got #493 -> discarded, resent ACK #489.
+    [R] [OUT_OF_ORDER] Expected Seq #489, got #494 -> discarded, resent ACK #489.
+[FAST_RTX] 3 dup ACKs for Seq #489 -> [RETRANSMIT] Seq #489 (ssthresh=3582, cwnd=6582)
+    [R] [OUT_OF_ORDER] Expected Seq #489, got #495 -> discarded, resent ACK #489.
+    [R] [OUT_OF_ORDER] Expected Seq #490, got #496 -> discarded, resent ACK #490.
+[ACK] Seq #489 confirmed
+    [R] [OUT_OF_ORDER] Expected Seq #490, got #497 -> discarded, resent ACK #490.
+[TIMEOUT] Seq #490 (RTO = 36.3 ms) -> [RETRANSMIT] Window Seq #490..#497 (cwnd reset to 1 MSS)
+[ACK] Seq #490 confirmed
+[ACK] Seq #491 confirmed
+[ACK] Seq #492 confirmed
+[ACK] Seq #493 confirmed
+[ACK] Seq #494 confirmed
+[ACK] Seq #495 confirmed
+[ACK] Seq #496 confirmed
+[ACK] Seq #497 confirmed
+    [R] Saved recv_sample.bin (512000 bytes).
+[CONN] FIN -> ACK -> FIN -> ACK (TIME_WAIT -> CLOSED)
+Mode : gbn
+Status : OK
+File : sample.bin (512000 bytes)
+Packets Sent : 754 (Retransmissions: 242, FastRtx: 34, Timeouts: 41)
+Completion Time : 7.87 s
+Throughput : 93.57 KiB/s | Goodput: 63.54 KiB/s
+Final EstRTT : 32.0 ms | Final RTO: 39.4 ms
+Integrity : MATCH
+===== T7, T8 (DROP_SEQ=100,512) =====
+Enter command:
+Bye.
+Mini-TCP Sender ready.
+Enter command: send sample.bin gbn 0 0 15 0
+[CONN] SYN -> SYN-ACK -> ACK (ESTABLISHED)
+[LOSS] Seq #100 dropped by channel
+    [R] [OUT_OF_ORDER] Expected Seq #100, got #101 -> discarded, resent ACK #100.
+    [R] [OUT_OF_ORDER] Expected Seq #100, got #102 -> discarded, resent ACK #100.
+    [R] [OUT_OF_ORDER] Expected Seq #100, got #103 -> discarded, resent ACK #100.
+    [R] [OUT_OF_ORDER] Expected Seq #100, got #104 -> discarded, resent ACK #100.
+    [R] [OUT_OF_ORDER] Expected Seq #100, got #105 -> discarded, resent ACK #100.
+    [R] [OUT_OF_ORDER] Expected Seq #100, got #106 -> discarded, resent ACK #100.
+    [R] [OUT_OF_ORDER] Expected Seq #100, got #107 -> discarded, resent ACK #100.
+    [R] [OUT_OF_ORDER] Expected Seq #100, got #108 -> discarded, resent ACK #100.
+[FAST_RTX] 3 dup ACKs for Seq #100 -> [RETRANSMIT] Seq #100 (ssthresh=10298, cwnd=13298)
+    [R] [OUT_OF_ORDER] Expected Seq #100, got #109 -> discarded, resent ACK #100.
+    [R] [OUT_OF_ORDER] Expected Seq #100, got #110 -> discarded, resent ACK #100.
+    [R] [OUT_OF_ORDER] Expected Seq #100, got #111 -> discarded, resent ACK #100.
+    [R] [OUT_OF_ORDER] Expected Seq #100, got #112 -> discarded, resent ACK #100.
+    [R] [OUT_OF_ORDER] Expected Seq #100, got #113 -> discarded, resent ACK #100.
+    [R] [OUT_OF_ORDER] Expected Seq #100, got #114 -> discarded, resent ACK #100.
+    [R] [OUT_OF_ORDER] Expected Seq #100, got #115 -> discarded, resent ACK #100.
+    [R] [OUT_OF_ORDER] Expected Seq #100, got #116 -> discarded, resent ACK #100.
+    [R] [OUT_OF_ORDER] Expected Seq #100, got #117 -> discarded, resent ACK #100.
+    [R] [OUT_OF_ORDER] Expected Seq #100, got #118 -> discarded, resent ACK #100.
+    [R] [OUT_OF_ORDER] Expected Seq #100, got #119 -> discarded, resent ACK #100.
+    [R] [OUT_OF_ORDER] Expected Seq #101, got #120 -> discarded, resent ACK #101.
+[ACK] Seq #100 confirmed
+    [R] [OUT_OF_ORDER] Expected Seq #101, got #121 -> discarded, resent ACK #101.
+    [R] [OUT_OF_ORDER] Expected Seq #101, got #122 -> discarded, resent ACK #101.
+    [R] [OUT_OF_ORDER] Expected Seq #101, got #123 -> discarded, resent ACK #101.
+    [R] [OUT_OF_ORDER] Expected Seq #101, got #124 -> discarded, resent ACK #101.
+    [R] [OUT_OF_ORDER] Expected Seq #101, got #125 -> discarded, resent ACK #101.
+    [R] [OUT_OF_ORDER] Expected Seq #101, got #126 -> discarded, resent ACK #101.
+    [R] [OUT_OF_ORDER] Expected Seq #101, got #127 -> discarded, resent ACK #101.
+    [R] [OUT_OF_ORDER] Expected Seq #101, got #128 -> discarded, resent ACK #101.
+[FAST_RTX] 3 dup ACKs for Seq #101 -> [RETRANSMIT] Seq #101 (ssthresh=5149, cwnd=8149)
+[ACK] Seq #101 confirmed
+[TIMEOUT] Seq #102 (RTO = 78.7 ms) -> [RETRANSMIT] Window Seq #102..#128 (cwnd reset to 1 MSS)
+[ACK] Seq #102 confirmed
+[ACK] Seq #103 confirmed
+[ACK] Seq #104 confirmed
+[ACK] Seq #105 confirmed
+[ACK] Seq #106 confirmed
+[ACK] Seq #107 confirmed
+[ACK] Seq #108 confirmed
+[ACK] Seq #109 confirmed
+[ACK] Seq #110 confirmed
+[ACK] Seq #111 confirmed
+[ACK] Seq #112 confirmed
+[ACK] Seq #113 confirmed
+[ACK] Seq #114 confirmed
+[ACK] Seq #115 confirmed
+[ACK] Seq #116 confirmed
+[ACK] Seq #117 confirmed
+[ACK] Seq #118 confirmed
+[ACK] Seq #119 confirmed
+[ACK] Seq #120 confirmed
+[ACK] Seq #121 confirmed
+[ACK] Seq #122 confirmed
+[ACK] Seq #123 confirmed
+[ACK] Seq #124 confirmed
+[ACK] Seq #125 confirmed
+[ACK] Seq #126 confirmed
+[ACK] Seq #127 confirmed
+[ACK] Seq #128 confirmed
+[LOSS] Seq #512 dropped by channel
+[TIMEOUT] Seq #512 (RTO = 65.6 ms) -> [RETRANSMIT] Window Seq #512..#512 (cwnd reset to 1 MSS)
+[ACK] Seq #512 confirmed
+    [R] Saved recv_sample.bin (512000 bytes).
+[CONN] FIN -> ACK -> FIN -> ACK (TIME_WAIT -> CLOSED)
+Mode : gbn
+Status : OK
+File : sample.bin (512000 bytes)
+Packets Sent : 542 (Retransmissions: 30, FastRtx: 2, Timeouts: 2)
+Completion Time : 2.43 s
+Throughput : 217.91 KiB/s | Goodput: 205.85 KiB/s
+Final EstRTT : 60.6 ms | Final RTO: 65.6 ms
+Integrity : MATCH
+Enter command: plot
+Congestion control chart saved to cwnd_plot.png
+===== T9 (receiver closed) =====
+Enter command: send sample.bin gbn 0 0 0 0
+[CONN] Sending SYN (attempt 1/5)... TIMEOUT
+[CONN] Sending SYN (attempt 2/5)... TIMEOUT
+[CONN] Sending SYN (attempt 3/5)... TIMEOUT
+[CONN] Sending SYN (attempt 4/5)... TIMEOUT
+[CONN] Sending SYN (attempt 5/5)... TIMEOUT -> Aborted.
+Mode : gbn
+Status : CONNECTION_ERROR
+File : sample.bin (512000 bytes)
+Packets Sent : 0 (Retransmissions: 0, FastRtx: 0, Timeouts: 5)
+Completion Time : 2.55 s
+Throughput : - | Goodput: -
+Final EstRTT : - | Final RTO: -
+Integrity : -
+===== T10 =====
+Enter command: send missing.bin gbn 0 0 0 0
+Mode : -
+Status : INVALID_INPUT
+File : missing.bin
+Packets Sent : -
+Completion Time : -
+Throughput : - | Goodput: -
+Final EstRTT : - | Final RTO: -
+Integrity : -
+Enter command: exit
+Bye.
